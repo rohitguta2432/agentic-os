@@ -1,0 +1,3107 @@
+{
+  "generatedAt": "2026-07-09T18:38:52.003Z",
+  "stats": {
+    "total": 387,
+    "personal": 67,
+    "plugin": 320,
+    "categories": 34
+  },
+  "skills": [
+    {
+      "id": "ai-plugins/endor-setup",
+      "name": "endor-setup",
+      "description": "Use when user asks to setup endorctl, install endorctl, run endorctl scan, scan for vulnerabilities, run endor scan or run Endor Labs scan or when any endorctl command fails with 'command not found', 'no such file or directory', authentication errors, 'unauthorized', '403', 'tenant not found', EOF error, or namespace/access errors.",
+      "category": "ai-plugins",
+      "source": "plugin",
+      "plugin": "ai-plugins"
+    },
+    {
+      "id": "atlassian/capture-tasks-from-meeting-notes",
+      "name": "capture-tasks-from-meeting-notes",
+      "description": "Analyze meeting notes to find action items and create Jira tasks for assigned work. When an agent needs to: (1) Create Jira tasks or tickets from meeting notes, (2) Extract or find action items from notes or Confluence pages, (3) Parse meeting notes for assigned tasks, or (4) Analyze notes and generate tasks for team members. Identifies assignees, looks up account IDs, and creates tasks with proper context.",
+      "category": "atlassian",
+      "source": "plugin",
+      "plugin": "atlassian"
+    },
+    {
+      "id": "atlassian/generate-status-report",
+      "name": "generate-status-report",
+      "description": "Generate project status reports from Jira issues and publish to Confluence. When an agent needs to: (1) Create a status report for a project, (2) Summarize project progress or updates, (3) Generate weekly/daily reports from Jira, (4) Publish status summaries to Confluence, or (5) Analyze project blockers and completion. Queries Jira issues, categorizes by status/priority, and creates formatted reports for delivery managers and executives.",
+      "category": "atlassian",
+      "source": "plugin",
+      "plugin": "atlassian"
+    },
+    {
+      "id": "atlassian/jira-sprint-dashboard",
+      "name": "jira-sprint-dashboard",
+      "description": ">-",
+      "category": "atlassian",
+      "source": "plugin",
+      "plugin": "atlassian"
+    },
+    {
+      "id": "atlassian/search-company-knowledge",
+      "name": "search-company-knowledge",
+      "description": "Search across company knowledge bases (Confluence, Jira, internal docs) to find and explain internal concepts, processes, and technical details. When an agent needs to: (1) Find or search for information about systems, terminology, processes, deployment, authentication, infrastructure, architecture, or technical concepts, (2) Search internal documentation, knowledge base, company docs, or our docs, (3) Explain what something is, how it works, or look up information, or (4) Synthesize information from multiple sources. Searches in parallel and provides cited answers.",
+      "category": "atlassian",
+      "source": "plugin",
+      "plugin": "atlassian"
+    },
+    {
+      "id": "atlassian/spec-to-backlog",
+      "name": "spec-to-backlog",
+      "description": "Automatically convert Confluence specification documents into structured Jira backlogs with Epics and implementation tickets. When an agent needs to: (1) Create Jira tickets from a Confluence page, (2) Generate a backlog from a specification, (3) Break down a spec into implementation tasks, or (4) Convert requirements into Jira issues. Handles reading Confluence pages, analyzing specifications, creating Epics with proper structure, and generating detailed implementation tickets linked to the Epic.",
+      "category": "atlassian",
+      "source": "plugin",
+      "plugin": "atlassian"
+    },
+    {
+      "id": "atlassian/triage-issue",
+      "name": "triage-issue",
+      "description": "Intelligently triage bug reports and error messages by searching for duplicates in Jira and offering to create new issues or add comments to existing ones. When an agent needs to: (1) Triage a bug report or error message, (2) Check if an issue is a duplicate, (3) Find similar past issues, (4) Create a new bug ticket with proper context, or (5) Add information to an existing ticket. Searches Jira for similar issues, identifies duplicates, checks fix history, and helps create well-structured bug reports.",
+      "category": "atlassian",
+      "source": "plugin",
+      "plugin": "atlassian"
+    },
+    {
+      "id": "atomic-agents/create-atomic-agent",
+      "name": "create-atomic-agent",
+      "description": "Build and wire an `AtomicAgent[InSchema, OutSchema]` — schemas, `AgentConfig`, `SystemPromptGenerator`, provider client, history, hooks, optional context providers. Use when the user asks to \"create an agent\", \"add another agent\", \"build an `AtomicAgent`\", \"wire up an agent\", \"make a planner/router/extractor agent\", or runs `/atomic-agents:create-atomic-agent`.",
+      "category": "atomic-agents",
+      "source": "plugin",
+      "plugin": "atomic-agents"
+    },
+    {
+      "id": "atomic-agents/create-atomic-context-provider",
+      "name": "create-atomic-context-provider",
+      "description": "Build a `BaseDynamicContextProvider` that injects a named, titled block into an agent's system prompt at every `run()` — current time, user identity, retrieved RAG docs, session state, cached DB schema. Use when the user asks to \"add a context provider\", \"inject X into the prompt\", \"give the agent dynamic context\", \"wire up RAG\", \"make a `BaseDynamicContextProvider`\", or runs `/atomic-agents:create-atomic-context-provider`.",
+      "category": "atomic-agents",
+      "source": "plugin",
+      "plugin": "atomic-agents"
+    },
+    {
+      "id": "atomic-agents/create-atomic-schema",
+      "name": "create-atomic-schema",
+      "description": "Design and write a `BaseIOSchema` input/output pair for an Atomic Agents agent or tool — docstrings, field descriptions, validators, error variants. Use when the user asks to \"create a schema\", \"design the input/output schema\", \"define an `IOSchema`\", \"write a `BaseIOSchema`\", \"model the agent's output\", or runs `/atomic-agents:create-atomic-schema`.",
+      "category": "atomic-agents",
+      "source": "plugin",
+      "plugin": "atomic-agents"
+    },
+    {
+      "id": "atomic-agents/create-atomic-tool",
+      "name": "create-atomic-tool",
+      "description": "Build a `BaseTool[InSchema, OutSchema]` subclass — input/output schemas, `BaseToolConfig`, `run()` (and optional `run_async()`), env-driven secrets, typed failure outputs. Use when the user asks to \"add a tool\", \"create a tool\", \"wrap an API as a tool\", \"build a `BaseTool`\", \"make a calculator/search/weather tool\", or runs `/atomic-agents:create-atomic-tool`.",
+      "category": "atomic-agents",
+      "source": "plugin",
+      "plugin": "atomic-agents"
+    },
+    {
+      "id": "atomic-agents/framework",
+      "name": "framework",
+      "description": "Guide for the Atomic Agents Python framework — schemas, agents, tools, context providers, prompts, orchestration, and provider configuration. Use when code imports from `atomic_agents`, defines an `AtomicAgent`, `BaseTool`, or `BaseIOSchema`, or the user asks about multi-agent orchestration or LLM-provider wiring in an atomic-agents project.",
+      "category": "atomic-agents",
+      "source": "plugin",
+      "plugin": "atomic-agents"
+    },
+    {
+      "id": "atomic-agents/new-app",
+      "name": "new-app",
+      "description": "Scaffold a new Atomic Agents project from scratch — create the directory, `pyproject.toml`, env file, first agent, and a runnable entry point. Use when the user asks to start a new atomic-agents project from scratch, says \"scaffold\" / \"new project\" / \"start from zero\", or runs `/atomic-agents:new-app`.",
+      "category": "atomic-agents",
+      "source": "plugin",
+      "plugin": "atomic-agents"
+    },
+    {
+      "id": "atomic-agents/release",
+      "name": "release",
+      "description": "Release a new version of atomic-agents to PyPI and GitHub. Use when the user asks to \"release\", \"publish\", \"deploy\", or \"bump version\" for atomic-agents.",
+      "category": "atomic-agents",
+      "source": "plugin",
+      "plugin": "atomic-agents"
+    },
+    {
+      "id": "brainstorm/brainstorm",
+      "name": "brainstorm",
+      "description": ">",
+      "category": "brainstorm",
+      "source": "plugin",
+      "plugin": "brainstorm"
+    },
+    {
+      "id": "chrome-devtools-mcp/a11y-debugging",
+      "name": "a11y-debugging",
+      "description": "Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when testing semantic HTML, ARIA labels, focus states, keyboard navigation, tap targets, and color contrast.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/chrome-devtools",
+      "name": "chrome-devtools",
+      "description": "Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. Use when debugging web pages, automating browser interactions, analyzing performance, or inspecting network requests. This skill does not apply to `--slim` mode (MCP configuration).",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/chrome-devtools-cli",
+      "name": "chrome-devtools-cli",
+      "description": "Use this skill to write shell scripts or run shell commands to automate tasks in the browser or otherwise use Chrome DevTools via CLI.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/creating-a-model",
+      "name": "creating-a-model",
+      "description": "```",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/debug-optimize-lcp",
+      "name": "debug-optimize-lcp",
+      "description": "Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenever the user asks about LCP performance, slow page loads, Core Web Vitals optimization, or wants to understand why their page's main content takes too long to appear. Also use when the user mentions \"largest contentful paint\", \"page load speed\", \"CWV\", or wants to improve how fast their hero image or main content renders.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/devtools-imports",
+      "name": "devtools-imports",
+      "description": "Conventions for importing code in Devtools to avoid build errors. Covers cross-module imports, internal imports, and the \"import * as\" requirement.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/devtools-module-merging",
+      "name": "devtools-module-merging",
+      "description": "Workflow for merging a DevTools submodule into its parent module. Covers BUILD.gn consolidation and updating devtools_grd_files.gni.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/devtools-source-maps",
+      "name": "devtools-source-maps",
+      "description": "Guidelines for utilizing source maps and structured stack traces in DevTools. Covers DebuggerWorkspaceBinding, StackTrace, SymbolizedError, and related UI widgets.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/devtools-ui-widgets",
+      "name": "devtools-ui-widgets",
+      "description": "Guidelines for building UI widgets using the MVP architecture in DevTools. Covers Widget lifecycle, lit-html views, and state management.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/devtools-verification",
+      "name": "devtools-verification",
+      "description": "MANDATORY: Activate this skill ANY TIME you need to build the project, run tests, or verify code health in DevTools. You MUST use this skill before executing commands like npm test, npm run build, autoninja, or linters, as it contains critical, repository-specific instructions on how to correctly format these commands, filter test runs, and interpret failures.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/devtools-version-control",
+      "name": "devtools-version-control",
+      "description": "Use when starting a new task, creating a branch, switching branches, managing branches, creating and uploading CLs, or handling stacked changes in the DevTools Gerrit-based workflow. ALWAYS use this instead of running standard git checkout/switch commands for branch creation.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/foundation-test-migration",
+      "name": "foundation-test-migration",
+      "description": "Migrating unit tests to foundation unit tests using TestUniverse and devtools_foundation_module. Use when moving tests away from DOM-heavy helpers like describeWithEnvironment or describeWithMockConnection.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/memory-leak-debugging",
+      "name": "memory-leak-debugging",
+      "description": "Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM errors, or wants to analyze heapsnapshots or run memory leak detection tools like memlab.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "chrome-devtools-mcp/troubleshooting",
+      "name": "troubleshooting",
+      "description": "Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill when list_pages, new_page, or navigate_page fail, or when the server initialization fails.",
+      "category": "chrome-devtools-mcp",
+      "source": "plugin",
+      "plugin": "chrome-devtools-mcp"
+    },
+    {
+      "id": "claude-code-setup/claude-automation-recommender",
+      "name": "claude-automation-recommender",
+      "description": "Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations, wants to optimize their Claude Code setup, mentions improving Claude Code workflows, asks how to first set up Claude Code for a project, or wants to know what Claude Code features they should use.",
+      "category": "claude-code-setup",
+      "source": "plugin",
+      "plugin": "claude-code-setup"
+    },
+    {
+      "id": "claude-md-management/claude-md-improver",
+      "name": "claude-md-improver",
+      "description": "Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.md files, evaluates quality against templates, outputs quality report, then makes targeted updates. Also use when the user mentions \"CLAUDE.md maintenance\" or \"project memory optimization\".",
+      "category": "claude-md-management",
+      "source": "plugin",
+      "plugin": "claude-md-management"
+    },
+    {
+      "id": "claude-mem/babysit",
+      "name": "babysit",
+      "description": "Watch a pull request or review cycle until it is ready to merge. Use when asked to babysit, monitor, or keep checking PR comments, reviews, and CI until all actionable issues are resolved.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/claude-code-plugin-release",
+      "name": "claude-code-plugin-release",
+      "description": "Automated semantic versioning and release workflow for Claude Code plugins. Handles version increments across package.json, marketplace.json, plugin.json manifests, build verification, git tagging, GitHub releases, and changelog generation. NPM publishing (so `npx claude-mem@X.Y.Z` resolves) is handed off to the human maintainer, who raised npm security.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/design-is",
+      "name": "design-is",
+      "description": "Audit a design against Dieter Rams' ten \"Good design is...\" principles, then hand off a /make-plan prompt for one of three outcomes — new design, refine design, or redesign. Use when the user says \"audit this design\", \"design review\", \"check this UI against Rams\", \"is this UI good\", \"critique this design\", \"design audit\", or asks for a critique that should lead to a plan.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/do",
+      "name": "do",
+      "description": "Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially one created by make-plan.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/how-it-works",
+      "name": "how-it-works",
+      "description": "Explain how claude-mem captures observations, when memory injection kicks in, and where data lives. Use when the user asks \"how does claude-mem work?\" or \"what is this thing doing?\".",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/knowledge-agent",
+      "name": "knowledge-agent",
+      "description": "Build and query AI-powered knowledge bases from claude-mem observations. Use when users want to create focused \"brains\" from their observation history, ask questions about past work patterns, or compile expertise on specific topics.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/learn-codebase",
+      "name": "learn-codebase",
+      "description": "Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to \"learn the codebase\", \"read the codebase\", \"prime\", or \"get up to speed\".",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/make-plan",
+      "name": "make-plan",
+      "description": "Create a detailed, phased implementation plan with documentation discovery. Use when asked to plan a feature, task, or multi-step implementation — especially before executing with do.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/mem-search",
+      "name": "mem-search",
+      "description": "Search claude-mem's persistent cross-session memory database. Use when user asks \"did we already solve this?\", \"how did we do X last time?\", or needs work from previous sessions.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/oh-my-issues",
+      "name": "oh-my-issues",
+      "description": "Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and bundle architectural-fix PRs that close clusters atomically. Use when an issue tracker has accumulated dozens of reports that share underlying defects, when asked to triage / consolidate / cluster / dedupe issues, when asked to build a plan series or roadmap from open issues, or when routing a new incoming bug into an existing plan.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/pathfinder",
+      "name": "pathfinder",
+      "description": "Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when asked to \"find the ideal path,\" unify duplicated systems, or audit architecture before a refactor. Emits a proposed unified flowchart plus per-system /make-plan prompts.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/smart-explore",
+      "name": "smart-explore",
+      "description": "Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a codebase efficiently.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/standup",
+      "name": "standup",
+      "description": "Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/timeline-report",
+      "name": "timeline-report",
+      "description": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project history analysis, development journey, or full project report.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/weekly-digests",
+      "name": "weekly-digests",
+      "description": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week — each receiving the prior week's carry-forward block — to produce one chapter per ISO week of data. Use when asked for \"weekly digests\", \"week-by-week story\", \"serial timeline\", or \"narrative chapters\" of a project's history.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/what-the",
+      "name": "what-the",
+      "description": "What the? Use when the user wants a plain-English breakdown of something technical — the who, what, where, why, and when.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "claude-mem/wowerpoint",
+      "name": "wowerpoint",
+      "description": "Turn one document into a kawaii NotebookLM slide-deck PDF. Use for \"wowerpoint this\", \"make a deck about <file>\", \"turn this report into slides\", or any request to render a single document as shareable narrative slides.",
+      "category": "claude-mem",
+      "source": "plugin",
+      "plugin": "claude-mem"
+    },
+    {
+      "id": "personal/caveman",
+      "name": "caveman",
+      "description": ">",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/claude-to-obsidian",
+      "name": "claude-to-obsidian",
+      "description": "Archive every Claude Code conversation into the Obsidian vault at ~/Documents/wiki as tagged, wikilinked markdown notes (chats/code/). Use when the user wants to track, export, sync, back up, or archive their Claude Code conversations/chats to Obsidian, set up automatic conversation tracking, or asks to \"sync claude to obsidian\", \"save my chats\", or catch up on un-exported sessions.",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/edit-article",
+      "name": "edit-article",
+      "description": "Edit and improve articles by restructuring sections, improving clarity, and tightening prose. Use when user wants to edit, revise, or improve an article draft.",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/grammar-corrector",
+      "name": "grammar-corrector",
+      "description": "Correct grammar, punctuation, spelling, and clarity issues in user-provided text while preserving the writer's voice, tone, and meaning. Use whenever the user says \"fix grammar\", \"correct grammar\", \"grammar check\", \"proofread this\", \"edit my writing\", \"polish this text\", \"clean this up\", \"make this read better\", \"check spelling\", \"edit for clarity\", or pastes a block of text and asks for corrections, even casually (\"can you clean this up?\", \"does this sound right?\"). Also trigger when the user shares LinkedIn posts, emails, essays, articles, captions, or messages they're about to send and asks for any kind of language pass. Lean toward triggering — if the user clearly wants their writing improved at the language level (not restructured or rewritten from scratch), this skill applies.",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/obsidian-vault",
+      "name": "obsidian-vault",
+      "description": "Search, create, and manage notes in the Obsidian vault with wikilinks and index notes. Use when user wants to find, create, or organize notes in Obsidian.",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/scrapling-official",
+      "name": "scrapling-official",
+      "description": "Scrape web pages using Scrapling with anti-bot bypass (like Cloudflare Turnstile), stealth headless browsing, spiders framework, adaptive scraping, and JavaScript rendering. Use when asked to scrape, crawl, or extract data from websites; web_fetch fails; the site has anti-bot protections; write Python code to scrape/crawl; or write spiders.",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/write-a-skill",
+      "name": "write-a-skill",
+      "description": "Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to create, write, or build a new skill.",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/writing-beats",
+      "name": "writing-beats",
+      "description": "Shape an article as a journey of beats, choose-your-own-adventure style. The user picks a starting beat from the raw material, you write only that beat, then offer options for where to pivot next, beat by beat, until the article reaches a natural end. Use when the user has raw material and wants to assemble it as a narrative rather than an argument.",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/writing-fragments",
+      "name": "writing-fragments",
+      "description": "Grilling session that mines the user for fragments — heterogeneous nuggets of writing (claims, vignettes, sharp sentences, half-thoughts) — and appends them to a single document as raw material for a future article. Use when the user wants to develop ideas before imposing structure, or mentions \"fragments\", \"ideate\", or \"raw material\" for writing.",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/writing-shape",
+      "name": "writing-shape",
+      "description": "Take a markdown file of raw material and shape it into an article through a conversational session — drafting candidate openings, growing the piece paragraph by paragraph, arguing about format (lists, tables, callouts, quotes) at each step. Use when the user has a pile of notes, fragments, or a rough draft and wants help turning it into something publishable.",
+      "category": "Content",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "deploy-on-aws/aws-architecture-diagram",
+      "name": "aws-architecture-diagram",
+      "description": "Generate validated AWS architecture diagrams as draw.io XML using official AWS4 icon libraries. Use this skill whenever the user wants to create, generate, or design AWS architecture diagrams, cloud infrastructure diagrams, or system design visuals. Also triggers for requests to visualize existing infrastructure from CloudFormation, CDK, or Terraform code. Supports two modes: analyze an existing codebase to auto-generate diagrams, or brainstorm interactively from scratch. Exports .drawio files with optional PNG/SVG/PDF export via draw.io desktop CLI.",
+      "category": "deploy-on-aws",
+      "source": "plugin",
+      "plugin": "deploy-on-aws"
+    },
+    {
+      "id": "deploy-on-aws/deploy",
+      "name": "deploy",
+      "description": "Deploy applications to AWS. Triggers on phrases like: deploy to AWS, host on AWS, run this on AWS, AWS architecture, estimate AWS cost, generate infrastructure. Analyzes any codebase and deploys to optimal AWS services.",
+      "category": "deploy-on-aws",
+      "source": "plugin",
+      "plugin": "deploy-on-aws"
+    },
+    {
+      "id": "deploy-on-aws/elastic-beanstalk",
+      "name": "elastic-beanstalk",
+      "description": "Deploy to AWS Elastic Beanstalk. Triggers on: elastic beanstalk, EB, managed EC2 platform, web app with managed patching, worker on EC2, Heroku alternative, don't want to manage servers or container orchestration, migrate from Heroku, managed operational lifecycle. Covers Elastic Beanstalk on EC2 for web and worker applications.",
+      "category": "deploy-on-aws",
+      "source": "plugin",
+      "plugin": "deploy-on-aws"
+    },
+    {
+      "id": "personal/full-output-enforcement",
+      "name": "full-output-enforcement",
+      "description": "Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/git-guardrails-claude-code",
+      "name": "git-guardrails-claude-code",
+      "description": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/image-to-code",
+      "name": "image-to-code",
+      "description": "Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/improve-codebase-architecture",
+      "name": "improve-codebase-architecture",
+      "description": "Find deepening opportunities in a codebase, informed by the domain language in CONTEXT.md and the decisions in docs/adr/. Use when the user wants to improve architecture, find refactoring opportunities, consolidate tightly-coupled modules, or make a codebase more testable and AI-navigable.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/karpathy-guidelines",
+      "name": "karpathy-guidelines",
+      "description": "Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/migrate-to-shoehorn",
+      "name": "migrate-to-shoehorn",
+      "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/prototype",
+      "name": "prototype",
+      "description": "Build a throwaway prototype to flesh out a design before committing to it. Routes between two branches — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route. Use when the user wants to prototype, sanity-check a data model or state machine, mock up a UI, explore design options, or says \"prototype this\", \"let me play with it\", \"try a few designs\".",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/request-refactor-plan",
+      "name": "request-refactor-plan",
+      "description": "Create a detailed refactor plan with tiny commits via user interview, then file it as a GitHub issue. Use when user wants to plan a refactor, create a refactoring RFC, or break a refactor into safe incremental steps.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/review",
+      "name": "review",
+      "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes — Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/PRD asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/scaffold-exercises",
+      "name": "scaffold-exercises",
+      "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/setup-matt-pocock-skills",
+      "name": "setup-matt-pocock-skills",
+      "description": "Sets up an `## Agent skills` block in AGENTS.md/CLAUDE.md and `docs/agents/` so the engineering skills know this repo's issue tracker (GitHub or local markdown), triage label vocabulary, and domain doc layout. Run before first use of `to-issues`, `to-prd`, `triage`, `diagnose`, `tdd`, `improve-codebase-architecture`, or `zoom-out` — or if those skills appear to be missing context about the issue tracker, triage labels, or domain docs.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/setup-pre-commit",
+      "name": "setup-pre-commit",
+      "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/tdd",
+      "name": "tdd",
+      "description": "Test-driven development with red-green-refactor loop. Use when user wants to build features or fix bugs using TDD, mentions \"red-green-refactor\", wants integration tests, or asks for test-first development.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/zoom-out",
+      "name": "zoom-out",
+      "description": "Tell the agent to zoom out and give broader context or a higher-level perspective. Use when you're unfamiliar with a section of code or need to understand how it fits into the bigger picture.",
+      "category": "Dev",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "exa/dotenv",
+      "name": "dotenv",
+      "description": "Load environment variables from a .env file into process.env for Node.js applications. Use when configuring apps with secrets, setting up local development environments, managing API keys and database uRLs, parsing .env file contents, or populating environment variables programmatically. Always use this skill when the user mentions .env, even for simple tasks like \"set up dotenv\" — the skill contains critical gotchas (encrypted keys, variable expansion, command substitution) that prevent common production issues.",
+      "category": "exa",
+      "source": "plugin",
+      "plugin": "exa"
+    },
+    {
+      "id": "exa/dotenvx",
+      "name": "dotenvx",
+      "description": "Use dotenvx to run commands with environment variables, manage multiple .env files, expand variables, and encrypt env files for safe commits and CI/CD.",
+      "category": "exa",
+      "source": "plugin",
+      "plugin": "exa"
+    },
+    {
+      "id": "exa/exa-agent",
+      "name": "exa-agent",
+      "description": "Use Exa Agent for async, multi-step web research, list-building, enrichment, structured output, run continuation, and coverage validation. Exa Agent can access additional data providers, fiber_ai, financial_datasets, similar_web, baselayer, affiliate, particle_news, jinko",
+      "category": "exa",
+      "source": "plugin",
+      "plugin": "exa"
+    },
+    {
+      "id": "exa/search",
+      "name": "search",
+      "description": "Deep research powered by Exa. Use for lead generation, literature reviews, deep dives, competitive analysis, or any query where one search falls short, including phrases like 'research this', 'find everything about', 'find me all', or 'deep dive on'.",
+      "category": "exa",
+      "source": "plugin",
+      "plugin": "exa"
+    },
+    {
+      "id": "expo/add-app-clip",
+      "name": "add-app-clip",
+      "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/building-native-ui",
+      "name": "building-native-ui",
+      "description": "Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, and native tabs.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/eas-app-stores",
+      "name": "eas-app-stores",
+      "description": "EAS service (paid). Deploy Expo apps to the app stores with EAS - build and submit to the iOS App Store, Google Play Store, and TestFlight, configure eas.json build and submit profiles, manage app versions and build numbers, and publish App Store metadata and ASO. Use whenever the user wants to deploy, release, or ship an app to production or the app stores, is preparing a production build, running eas build or eas submit, shipping to TestFlight, bumping version or build numbers, or setting up store listing metadata. For deploying an Expo website or API routes, use the eas-hosting skill.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/eas-hosting",
+      "name": "eas-hosting",
+      "description": "EAS service (paid). Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, run eas deploy for production and PR preview URLs, manage environment secrets and custom domains, and work within the Cloudflare Workers runtime. Also covers authoring API routes (+api.ts handlers, HTTP methods, request handling, CORS). Use when deploying an Expo web app or API routes, setting up EAS Hosting, or configuring hosting environments and domains. Not for native builds or store releases - use the eas-app-stores skill for those.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/eas-observe",
+      "name": "eas-observe",
+      "description": "EAS service (paid). Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve hook, the Expo Router / React Navigation integrations for per-route metrics, and user-defined events via `Observe.logEvent`), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:versions`), or interpreting the resulting metrics (cold/warm launch, TTR, TTI, navigation cold/warm TTR, update download, and the TTI frameRate params for triaging slow startups).",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/eas-simulator",
+      "name": "eas-simulator",
+      "description": "EAS service (paid). Run and control a user's app on a remote iOS/Android simulator hosted on EAS cloud. Read before running any `eas simulator:*` commands - it has the current syntax for this experimental API. Use whenever the user needs a simulator they can't run locally - 'run my app on a cloud simulator', 'use eas simulator to run/install/screenshot my app', 'I'm on Linux/Cursor and need an iOS device', 'no sim on this box / headless CI', 'let an agent click through my app and screenshot it', 'test my dev build on a remote sim with live reload', 'stream a sim to my browser' - even when they don't say 'EAS Simulator' or 'cloud'. On a host WITHOUT a local simulator (Linux, CI, cloud sandbox) it's the default; on macOS, do NOT auto-trigger for a plain 'run on the simulator' - use it only for a cloud/remote/shareable sim, an iOS version they lack, or an agent-driven session. NOT for local sims (expo run:ios, Xcode, Android Studio), EAS Build/Update, web preview, or physical devices.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/eas-update-insights",
+      "name": "eas-update-insights",
+      "description": "EAS service (paid). Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA users per channel. Use when the user asks how an update is performing, whether a rollout is healthy, how many users are on the embedded build vs OTA, or wants to gate CI on update health.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/eas-workflows",
+      "name": "eas-workflows",
+      "description": "EAS service (paid). Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-api-routes",
+      "name": "expo-api-routes",
+      "description": "Guidelines for creating API routes in Expo Router with EAS Hosting",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-app-clip",
+      "name": "expo-app-clip",
+      "description": "Framework (OSS). Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-brownfield",
+      "name": "expo-brownfield",
+      "description": "Framework (OSS). Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native in a native app, AAR/XCFramework, or adding Expo to an existing Kotlin/Swift project. Covers both the isolated approach and the integrated approach.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-cicd-workflows",
+      "name": "expo-cicd-workflows",
+      "description": "Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-data-fetching",
+      "name": "expo-data-fetching",
+      "description": "Framework (OSS). Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, caching, offline support, and Expo Router data loaders (`useLoaderData`).",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-deployment",
+      "name": "expo-deployment",
+      "description": "Deploy Expo apps to production with EAS — build and submit to the iOS App Store, Google Play Store, and TestFlight, configure eas.json build and submit profiles, manage app versions and build numbers, publish App Store metadata and ASO, and deploy web bundles and API routes via EAS Hosting. Use whenever the user is preparing a production build, running eas build or eas submit, shipping to TestFlight, releasing or rolling out to the app stores, bumping version or build numbers, or setting up store listing metadata for an Expo app.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-dev-client",
+      "name": "expo-dev-client",
+      "description": "Framework (OSS). Build and distribute Expo development clients locally or via TestFlight for internal testing. For production TestFlight releases and store submission, use the eas-app-stores skill.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-dom",
+      "name": "expo-dom",
+      "description": "Framework (OSS). Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally. For the end-to-end migration of a whole web app, use the expo-web-to-native skill.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-examples",
+      "name": "expo-examples",
+      "description": "Framework (OSS). Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). Use when integrating a third-party library or service into an existing Expo app and you want the canonical, version-matched pattern to adapt, or when scaffolding a new project from one with `npx create-expo --example`.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-module",
+      "name": "expo-module",
+      "description": "Framework (OSS). Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, config plugins, lifecycle hooks, autolinking, and type system. Use when building or modifying native modules for Expo.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-native-ui",
+      "name": "expo-native-ui",
+      "description": "Framework (OSS). Build beautiful, native-feeling Expo screens. Covers Apple HIG styling, semantic colors, native controls, SF Symbols, media, animations, visual effects, gradients, storage, and responsive layout. For routing and navigation, use the expo-router skill.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-observe",
+      "name": "expo-observe",
+      "description": "Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve hook, and the Expo Router / React Navigation integrations for per-route metrics), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:versions`), or interpreting the resulting metrics (cold/warm launch, TTR, TTI, navigation cold/warm TTR, update download, and the TTI frameRate params for triaging slow startups).",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-router",
+      "name": "expo-router",
+      "description": "Framework (OSS). Navigation and routing for Expo Router. Covers file-based routes, groups and dynamic routes, folder organization, Link with previews and context menus, native Stack, page titles, modals and form sheets, NativeTabs, headers and toolbars, and header search bars.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-tailwind-setup",
+      "name": "expo-tailwind-setup",
+      "description": "Framework (OSS). Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-ui",
+      "name": "expo-ui",
+      "description": "Framework (OSS). Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. Covers universal cross-platform components (Host, Column, Row, Button, Text, List, and more imported from @expo/ui), drop-in replacements for popular React Native community libraries (BottomSheet, DateTimePicker, Slider, Menu, etc.), and platform-specific SwiftUI (@expo/ui/swift-ui, iOS only) and Jetpack Compose (@expo/ui/jetpack-compose, Android only) trees and modifiers. Use when adding or reviewing @expo/ui Host/RNHostView trees, building native-feeling UI where standard React Native components fall short (grouped settings forms with toggles, sections, menus, sheets, pickers, sliders), choosing between universal and platform-specific components, or replacing an RN community UI library with a native @expo/ui equivalent. Not for custom native modules, Expo Router navigation, Reanimated, or data fetching.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-upgrade",
+      "name": "expo-upgrade",
+      "description": "Framework (OSS). Guidelines for upgrading Expo SDK versions and fixing dependency issues",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/expo-web-to-native",
+      "name": "expo-web-to-native",
+      "description": "Framework (OSS). Migrate an existing web React app to a native iOS/Android app with Expo. Use when the user wants to turn a website into a mobile app, port a Next.js/Vite/CRA React codebase to React Native, reuse web code on native incrementally, or asks how web idioms (the DOM, CSS, React Router, localStorage, window) map to native. This is the end-to-end migration guide; use the `expo-dom` skill for the DOM-component mechanism itself.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/native-data-fetching",
+      "name": "native-data-fetching",
+      "description": "Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, caching, offline support, and Expo Router data loaders (`useLoaderData`).",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/upgrading-expo",
+      "name": "upgrading-expo",
+      "description": "Guidelines for upgrading Expo SDK versions and fixing dependency issues",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "expo/use-dom",
+      "name": "use-dom",
+      "description": "Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally.",
+      "category": "expo",
+      "source": "plugin",
+      "plugin": "expo"
+    },
+    {
+      "id": "find-skills/find-skills",
+      "name": "find-skills",
+      "description": ">",
+      "category": "find-skills",
+      "source": "plugin",
+      "plugin": "find-skills"
+    },
+    {
+      "id": "firecrawl/firecrawl",
+      "name": "firecrawl",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "firecrawl/firecrawl-agent",
+      "name": "firecrawl-agent",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "firecrawl/firecrawl-crawl",
+      "name": "firecrawl-crawl",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "firecrawl/firecrawl-download",
+      "name": "firecrawl-download",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "firecrawl/firecrawl-interact",
+      "name": "firecrawl-interact",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "firecrawl/firecrawl-map",
+      "name": "firecrawl-map",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "firecrawl/firecrawl-monitor",
+      "name": "firecrawl-monitor",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "firecrawl/firecrawl-parse",
+      "name": "firecrawl-parse",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "firecrawl/firecrawl-scrape",
+      "name": "firecrawl-scrape",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "firecrawl/firecrawl-search",
+      "name": "firecrawl-search",
+      "description": "|",
+      "category": "firecrawl",
+      "source": "plugin",
+      "plugin": "firecrawl"
+    },
+    {
+      "id": "frontend-design/frontend-design",
+      "name": "frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics.",
+      "category": "frontend-design",
+      "source": "plugin",
+      "plugin": "frontend-design"
+    },
+    {
+      "id": "hookify/writing-hookify-rules",
+      "name": "writing-hookify-rules",
+      "description": "This skill should be used when the user asks to \"create a hookify rule\", \"write a hook rule\", \"configure hookify\", \"add a hookify rule\", or needs guidance on hookify rule syntax and patterns.",
+      "category": "hookify",
+      "source": "plugin",
+      "plugin": "hookify"
+    },
+    {
+      "id": "huggingface-skills/hf-cli",
+      "name": "hf-cli",
+      "description": "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. Use when: handling authentication; managing local cache; managing Hugging Face Buckets; running or scheduling jobs on Hugging Face infrastructure; managing Hugging Face repos; discussions and pull requests; browsing models, datasets and spaces; reading, searching, or browsing academic papers; managing collections; querying datasets; configuring spaces; setting up webhooks; or deploying and managing HF Inference Endpoints. Make sure to use this skill whenever the user mentions 'hf', 'huggingface', 'Hugging Face', 'huggingface-cli', or 'hugging face cli', or wants to do anything related to the Hugging Face ecosystem and to AI and ML in general. Also use for cloud storage needs like training checkpoints, data pipelines, or agent traces. Use even if the user doesn't explicitly ask for a CLI command. Replaces the deprecated `huggingface-cli`.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/hf-cloud-aws-context-discovery",
+      "name": "hf-cloud-aws-context-discovery",
+      "description": "Discover the user's local AWS context (active profile, region, account ID, caller identity) at the start of any AWS task. Use this skill before any other AWS work — deploying to SageMaker, creating resources, calling AWS APIs, or anything that touches an AWS account. Use it especially when the user has not specified a region or profile explicitly, when they say things like \"use my AWS account\", \"deploy to AWS\", \"use my profile\", or when about to make any AWS CLI or SDK call. Never guess the region or account ID — always use this skill to read it from the local configuration first.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/hf-cloud-python-env-setup",
+      "name": "hf-cloud-python-env-setup",
+      "description": "Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use this skill whenever Python code will be executed for a SageMaker deployment, training job, or any AWS automation — including when about to run `pip install`, when about to invoke `boto3`, when creating or activating a virtualenv, or when the user asks to \"set up the environment\". Never use system Python and never `pip install` into it. Always isolate. This skill prevents the most common failure modes: wrong Python version, dependency conflicts, and stale SDKs.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/hf-cloud-sagemaker-deployment-planner",
+      "name": "hf-cloud-sagemaker-deployment-planner",
+      "description": "Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model on SageMaker or AWS — including phrases like \"deploy a model\", \"host this LLM on AWS\", \"serve this embedding model\", \"deploy a reranker\", \"deploy a text-to-image / diffusion model\", \"host this for async inference\", \"create an endpoint\", \"serve my fine-tuned model\", or any request that involves making a model available for inference on AWS. Use this even when the user is vague (e.g. \"I just want to get this running on AWS, you figure it out\"). Works for text-generation LLMs, embedding models, rerankers, classifiers, text-to-image / diffusion models — picks the right serving stack and chooses between real-time and async inference. This is the entry-point skill for SageMaker deployment work — it asks clarifying questions, picks a deployment pathway, and coordinates the other deployment skills.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/hf-cloud-sagemaker-iam-preflight",
+      "name": "hf-cloud-sagemaker-iam-preflight",
+      "description": "Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, training job, or any resource that requires an execution role. Use it especially when the user has not provided a role ARN explicitly, when scripts are about to call `iam:CreateRole`, or when an AccessDenied error mentions an IAM action. Never blindly call `iam:CreateRole` — always check for existing roles first. This skill prevents the most common SageMaker deployment failure: trying to create IAM resources from an SSO principal that has no IAM write permissions.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/hf-cloud-sagemaker-production-defaults",
+      "name": "hf-cloud-sagemaker-production-defaults",
+      "description": "Create a SageMaker endpoint (real-time or async) with autoscaling, CloudWatch alarms, and tagging enabled by default. Use this skill whenever about to create a SageMaker endpoint, write deployment code that calls `create_endpoint`, or finalize a deployment after the image URI and IAM role are known. Provides deploy.py for real-time endpoints and deploy_async.py for async endpoints (with genuine scale-to-zero support). This is the last step in the SageMaker deployment workflow. Never generate a bare `create_endpoint` call without these defaults — endpoints without autoscaling or alarms are demos, not deployments.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/hf-cloud-serving-image-selection",
+      "name": "hf-cloud-serving-image-selection",
+      "description": "Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a SageMaker endpoint and an image URI needs to be chosen — including when the user says \"deploy this LLM\", \"host this HuggingFace model\", \"serve this fine-tuned model\", \"deploy this embedding model\", \"host a reranker\", \"serve a sentence-transformers model\", or when about to hardcode any container URI in deployment code. HuggingFace-curated Deep Learning Containers are ALWAYS preferred: HuggingFace vLLM (LLMs and generative rerankers), HuggingFace vLLM-Omni (multimodal), TEI (embeddings/cross-encoder rerankers), HF Inference Toolkit (other transformers). Generic images (AWS vLLM, DJL-LMI, SGLang) are used only when no HuggingFace image is compatible — never merely because they carry a newer version. Never hardcode a container URI from memory and never default to TGI. Prevents stale-image failures and wrong-region URIs.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/hf-mcp",
+      "name": "hf-mcp",
+      "description": "Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch documentation, run compute jobs, and use Gradio Spaces as AI tools. Available when connected to the HF MCP server.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/hf-mem",
+      "name": "hf-mem",
+      "description": "Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from the Hugging Face Hub",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-best",
+      "name": "huggingface-best",
+      "description": ">",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-community-evals",
+      "name": "huggingface-community-evals",
+      "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate. Not for HF Jobs orchestration, model-card PRs, .eval_results publication, or community-evals automation.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-datasets",
+      "name": "huggingface-datasets",
+      "description": "Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-gradio",
+      "name": "huggingface-gradio",
+      "description": "Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-llm-trainer",
+      "name": "huggingface-llm-trainer",
+      "description": "Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsloth with Hugging Face Jobs infrastructure. Covers SFT, DPO, GRPO and reward modeling training methods, plus GGUF conversion for local deployment. Includes guidance on the TRL Jobs package, UV scripts with PEP 723 format, dataset preparation and validation, hardware selection, cost estimation, Trackio monitoring, Hub authentication, model selection/leaderboards and model persistence. Use for tasks involving cloud GPU training, GGUF conversion, or when users mention training on Hugging Face Jobs without local GPU setup.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-local-models",
+      "name": "huggingface-local-models",
+      "description": "Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local serving.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-lora-space-builder",
+      "name": "huggingface-lora-space-builder",
+      "description": "Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to create, generate, ship, or publish a Space, demo, Gradio app, or playground for a LoRA — including LoRAs for Qwen-Image, Qwen-Image-Edit, LTX-Video, Wan, FLUX, SDXL, or other diffusion base models. Also triggers when someone describes a LoRA they trained or hosts on the Hub and wants to share it. Covers picking the right base pipeline and `diffusers` inference recipe, designing a UI tailored to the LoRA's task and inputs (Union/multi-task control, edit, video, image, etc.), respecting model-card recommendations (trigger words, steps, guidance, LoRA scale, example inputs), and shipping to ZeroGPU hardware as a private Space by default.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-paper-publisher",
+      "name": "huggingface-paper-publisher",
+      "description": "Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and generating professional markdown-based research articles.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-papers",
+      "name": "huggingface-papers",
+      "description": "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. Use when the user shares a Hugging Face paper page URL, an arXiv URL or ID, or asks to summarize, explain, or analyze an AI research paper.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-spaces",
+      "name": "huggingface-spaces",
+      "description": "Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading, debugging, buckets, inference providers, community grants. Use whenever the user asks to create or host an app on Hugging Face, port code onto ZeroGPU, fix a Space that won't build or run, or otherwise work with `hf spaces …`, `@spaces.GPU`, Space README frontmatter, or the `spaces` Python package.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-tool-builder",
+      "name": "huggingface-tool-builder",
+      "description": "Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combining API calls or the task will be repeated/automated. This Skill creates a reusable script to fetch, enrich or process data.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-trackio",
+      "name": "huggingface-trackio",
+      "description": "Track and visualize ML training experiments with Trackio. Use when logging metrics during training (Python API), firing alerts for training diagnostics, or retrieving/analyzing logged metrics (CLI). Supports real-time dashboard visualization, alerts with webhooks, HF Space syncing, and JSON output for automation.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-vision-trainer",
+      "name": "huggingface-vision-trainer",
+      "description": "Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models — MobileNetV3, MobileViT, ResNet, ViT/DINOv3 — plus any Transformers classifier), and SAM/SAM2 segmentation using Hugging Face Transformers on Hugging Face Jobs cloud GPUs. Covers COCO-format dataset preparation, Albumentations augmentation, mAP/mAR evaluation, accuracy metrics, SAM segmentation with bbox/point prompts, DiceCE loss, hardware selection, cost estimation, Trackio monitoring, and Hub persistence. Use when users mention training object detection, image classification, SAM, SAM2, segmentation, image matting, DETR, D-FINE, RT-DETR, ViT, timm, MobileNet, ResNet, bounding box models, or fine-tuning vision models on Hugging Face Jobs.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/huggingface-zerogpu",
+      "name": "huggingface-zerogpu",
+      "description": "AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU. Use when writing or reviewing code that uses `@spaces.GPU`, configuring `python_version` or `requirements.txt` for a ZeroGPU Space, or handling ZeroGPU-specific code constraints — pickle-based process isolation, `gr.State` semantics across the worker boundary, no `torch.compile` (use AoTI instead), CUDA wheel-only builds (no `nvcc` at build or runtime), large vs xlarge sizing, and dynamic duration callables. Make sure to use this skill whenever the user mentions ZeroGPU, `@spaces.GPU`, or the `spaces` Python package, or hits ZeroGPU-specific code errors like `PicklingError` across the worker boundary, `illegal duration`, or `flash-attn` wheel-build failures — even when the user does not explicitly ask for ZeroGPU coding guidance. Trigger on `import spaces` or `@spaces.GPU` in code.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/train-sentence-transformers",
+      "name": "train-sentence-transformers",
+      "description": "Train or fine-tune sentence-transformers models across `SentenceTransformer` (bi-encoder; dense or static embedding model; for retrieval, similarity, clustering, classification, paraphrase mining, dedup, multimodal), `CrossEncoder` (reranker; pair scoring for two-stage retrieval / pair classification), and `SparseEncoder` (SPLADE, sparse embedding model; for learned-sparse retrieval). Covers loss selection, hard-negative mining, evaluators, distillation, LoRA, Matryoshka, and Hugging Face Hub publishing. Use for any sentence-transformers training task.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/transformers-js",
+      "name": "transformers-js",
+      "description": "Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript. Supports NLP (text classification, translation, summarization), computer vision (image classification, object detection), audio (speech recognition, audio classification), and multimodal tasks. Works in browsers and server-side runtimes (Node.js, Bun, Deno) with WebGPU/WASM using pre-trained models from Hugging Face Hub.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "huggingface-skills/trl-training",
+      "name": "trl-training",
+      "description": "Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training via CLI commands.",
+      "category": "huggingface-skills",
+      "source": "plugin",
+      "plugin": "huggingface-skills"
+    },
+    {
+      "id": "impeccable/impeccable",
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface. Covers websites, landing pages, dashboards, product UI, app shells, components, forms, settings, onboarding, and empty states. Handles UX review, visual hierarchy, information architecture, cognitive load, accessibility, performance, responsive behavior, theming, anti-patterns, typography, fonts, spacing, layout, alignment, color, motion, micro-interactions, UX copy, error states, edge cases, i18n, and reusable design systems or tokens. Also use for bland designs that need to become bolder or more delightful, loud designs that should become quieter, live browser iteration on UI elements, or ambitious visual effects that should feel technically extraordinary. Not for backend-only or non-UI tasks.",
+      "category": "impeccable",
+      "source": "plugin",
+      "plugin": "impeccable"
+    },
+    {
+      "id": "personal/agentgrade",
+      "name": "agentgrade",
+      "description": "Audit any AI agent codebase for production readiness. Grades the repo against five pillars — evaluation, observability, data foundation, orchestration, governance — plus an incident playbook check, then reports the gaps ranked by risk with the exact artifact to build next. Use when the user says \"audit my agent\", \"agentgrade\", \"is this agent production ready\", \"production readiness check\", \"agent gap analysis\", or is about to deploy/launch an AI agent to real users.",
+      "category": "Investing",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/design-taste-frontend",
+      "name": "design-taste-frontend",
+      "description": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check.",
+      "category": "Investing",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/diagnose",
+      "name": "diagnose",
+      "description": "Disciplined diagnosis loop for hard bugs and performance regressions. Reproduce → minimise → hypothesise → instrument → fix → regression-test. Use when user says \"diagnose this\" / \"debug this\", reports a bug, says something is broken/throwing/failing, or describes a performance regression.",
+      "category": "Investing",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/fable-mode",
+      "name": "fable-mode",
+      "description": "Emulate Claude Fable 5's reasoning depth and tool-use efficiency on smaller models (Opus 4.8, Sonnet). Enforces hypothesis-first debugging, assumption verification, parallel tool calls, read-before-edit, minimal diffs, and evidence-based completion. Use when starting any non-trivial coding, debugging, refactoring, architecture, or multi-step task — especially when the session model is Opus or Sonnet and the user wants maximum reasoning quality per token.",
+      "category": "Investing",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/industrial-brutalist-ui",
+      "name": "industrial-brutalist-ui",
+      "description": "Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites that need to feel like declassified blueprints.",
+      "category": "Investing",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/myfinancial-jira",
+      "name": "myfinancial-jira",
+      "description": "Read and write Jira tickets on myfinancial.atlassian.net via the pre-authenticated jira-pp-cli binary. Use whenever the user mentions a SCRUM-NNN ticket, says \"myfinancial jira\", \"read this ticket\", \"fetch SCRUM-X\", \"list myfinancial issues\", \"search myfinancial tickets\", \"create a Jira ticket on myfinancial\", \"comment on SCRUM-X\", \"transition SCRUM-X to done\", or pastes a myfinancial.atlassian.net URL. Also use for any project on this Atlassian instance (Jira Cloud REST API v3). Auth is already wired in ~/.config/jira-pp-cli/secrets.env — no token prompt needed.",
+      "category": "Investing",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/research",
+      "name": "research",
+      "description": "Web research with citations, powered by Firecrawl (search + scrape to clean markdown), with automatic fallback to built-in WebSearch/WebFetch. Scales with complexity — a simple lookup runs one pass; a broad, multi-faceted investigation fans out into parallel research agents (one sub-question each) that start immediately, then merges into one cited briefing. Use to investigate a topic, gather current/up-to-date information, compare options, or produce a sourced briefing. Trigger phrases — \"research\", \"/research\", \"look up\", \"find out about\", \"deep dive on\", \"what's the latest on\", \"gather sources on\", \"investigate\".",
+      "category": "Investing",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/swing-india",
+      "name": "swing-india",
+      "description": "Self-evolving India cash-equity swing trade scanner + analyzer + paper-trading tracker. DEFAULT MODE = DASHBOARD — when invoked with NO ticker (e.g. \"/swing-india\", \"swing-india\", \"suggest stocks\", \"what to buy\"), prints comprehensive single-output summary covering (1) DAILY paper-trading progress on every open position (live CMP, unrealized PnL, R-multiple, EXIT/TRAIL/WATCH/HOLD signal, days held), (2) PORTFOLIO totals (invested, market value, unrealized PnL ₹ and %), (3) CLOSED history stats (count, win rate, avg R, realized PnL), (4) SCAN of Nifty100 universe with top 10 ranked BUY picks (entry, stop, T1, T2, qty, horizon, auto-persisted to proposed[]), (5) SUGGESTED ACTIONS with copy-paste swing close commands. Single invocation = full dashboard. Other modes: scan (scan only), daily (progress only), analyze (single ticker deep dive), review (open positions quick check), close (log outcome), compile (rewrite learnings), stats (W/L summary). Cash equity ONLY — F&O blocked. Reads ~/wiki/swing-india-learnings.md to apply learned skip-list + thresholds. Self-evolves from logged trade outcomes. Use when the user says \"/swing-india\", \"swing-india\", \"suggest stocks\", \"what to buy\", \"find swing setups\", \"scan for swings\", \"swing scan\", \"swing analyze X\", \"/swing-india X\", \"/swing-india review\", \"/swing-india close X Y reason\", \"/swing-india compile\", \"/swing-india daily\", \"/swing-india progress\", \"/swing-india report\", \"daily paper trade summary\", \"how are my swings doing\", \"paper trade progress\", \"give me summary\", or asks for India swing trade picks/analysis/progress.",
+      "category": "Investing",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/usage-dashboard",
+      "name": "usage-dashboard",
+      "description": "Show token usage and estimated cost across local Claude Code instances. Use when the user asks to see their Claude Code usage, token usage, cost, spend, or a usage dashboard — especially across multiple accounts/config dirs (~/.claude and ~/.claude-myfinancial).",
+      "category": "Investing",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "last30days/last30days",
+      "name": "last30days",
+      "description": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web.",
+      "category": "last30days",
+      "source": "plugin",
+      "plugin": "last30days"
+    },
+    {
+      "id": "mcp-server-dev/build-mcp-app",
+      "name": "build-mcp-app",
+      "description": "This skill should be used when the user wants to build an \"MCP app\", add \"interactive UI\" or \"widgets\" to an MCP server, \"render components in chat\", build \"MCP UI resources\", make a tool that shows a \"form\", \"picker\", \"dashboard\" or \"confirmation dialog\" inline in the conversation, or mentions \"apps SDK\" in the context of MCP. Use AFTER the build-mcp-server skill has settled the deployment model, or when the user already knows they want UI widgets.",
+      "category": "mcp-server-dev",
+      "source": "plugin",
+      "plugin": "mcp-server-dev"
+    },
+    {
+      "id": "mcp-server-dev/build-mcp-server",
+      "name": "build-mcp-server",
+      "description": "This skill should be used when the user asks to \"build an MCP server\", \"create an MCP\", \"make an MCP integration\", \"wrap an API for Claude\", \"expose tools to Claude\", \"make an MCP app\", or discusses building something with the Model Context Protocol. It is the entry point for MCP server development — it interrogates the user about their use case, determines the right deployment model (remote HTTP, MCPB, local stdio), picks a tool-design pattern, and hands off to specialized skills.",
+      "category": "mcp-server-dev",
+      "source": "plugin",
+      "plugin": "mcp-server-dev"
+    },
+    {
+      "id": "mcp-server-dev/build-mcpb",
+      "name": "build-mcpb",
+      "description": "This skill should be used when the user wants to \"package an MCP server\", \"bundle an MCP\", \"make an MCPB\", \"ship a local MCP server\", \"distribute a local MCP\", discusses \".mcpb files\", mentions bundling a Node or Python runtime with their MCP server, or needs an MCP server that interacts with the local filesystem, desktop apps, or OS and must be installable without the user having Node/Python set up.",
+      "category": "mcp-server-dev",
+      "source": "plugin",
+      "plugin": "mcp-server-dev"
+    },
+    {
+      "id": "personal/brandkit",
+      "name": "brandkit",
+      "description": "Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained for minimalist, cinematic, editorial, dark-tech, luxury, cultural, security, gaming, developer-tool, and consumer-app brand systems. Optimized for intentional logo concepting, refined composition, sparse typography, strong symbolic meaning, premium mockups, art-directed imagery, and flexible grid layouts.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/design-taste-frontend-v1",
+      "name": "design-taste-frontend-v1",
+      "description": "The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2 experimental), which is a substantial rewrite. Use this v1 install name only if you need exact backward compatibility.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/gpt-taste",
+      "name": "gpt-taste",
+      "description": "Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editorial typography (bans 6-line wraps), gapless bento grids, strict GSAP ScrollTriggers (pinning, stacking, scrubbing), inline micro-images, and massive section spacing.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/grill-with-docs",
+      "name": "grill-with-docs",
+      "description": "Grilling session that challenges your plan against the existing domain model, sharpens terminology, and updates documentation (CONTEXT.md, ADRs) inline as decisions crystallise. Use when user wants to stress-test a plan against their project's language and documented decisions.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/handoff",
+      "name": "handoff",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/hermes-start",
+      "name": "hermes-start",
+      "description": "Boot full Hermes Agent local stack on macOS — Ollama service, hermes3:8b model warmup, Hermes Desktop GUI, optional gateway. Use when user says /hermes-start, \"hermes-start\", \"harmes-start\" (common typo), \"start hermes\", \"spin up hermes\", \"launch hermes desktop\", \"run hermes agent locally\", or \"boot hermes stack\".",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/imagegen-frontend-web",
+      "name": "imagegen-frontend-web",
+      "description": "Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE separate horizontal image FOR EVERY section. A landing page with 8 sections produces 8 images. Never compress multiple sections into one image. Enforces composition variety (not always left-text / right-image), background-image freedom, varied CTAs, varied hero scales (giant / mid / mini minimalist), narrative concept spine, second-read moments, and a single consistent palette across all images. Optimized for landing pages, marketing sites, and product comps that developers or coding models can accurately recreate.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/qa",
+      "name": "qa",
+      "description": "Interactive QA session where user reports bugs or issues conversationally, and the agent files GitHub issues. Explores the codebase in the background for context and domain language. Use when user wants to report bugs, do QA, file issues conversationally, or mentions \"QA session\".",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/stitch-design-taste",
+      "name": "stitch-design-taste",
+      "description": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/task-observer",
+      "name": "task-observer",
+      "description": ">",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/teach",
+      "name": "teach",
+      "description": "Teach the user a new skill or concept, within this workspace.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/to-issues",
+      "name": "to-issues",
+      "description": "Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices. Use when user wants to convert a plan into issues, create implementation tickets, or break down work into issues.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/triage",
+      "name": "triage",
+      "description": "Triage issues through a state machine driven by triage roles. Use when user wants to create an issue, triage issues, review incoming bugs or feature requests, prepare issues for an AFK agent, or manage issue workflow.",
+      "category": "Memory & Meta",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/design-an-interface",
+      "name": "design-an-interface",
+      "description": "Generate multiple radically different interface designs for a module using parallel sub-agents. Use when user wants to design an API, explore interface options, compare module shapes, or mentions \"design it twice\".",
+      "category": "Misc",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/grill-me",
+      "name": "grill-me",
+      "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\".",
+      "category": "Misc",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/high-end-visual-design",
+      "name": "high-end-visual-design",
+      "description": "Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animations that make a website feel expensive. Blocks all the common defaults that make AI designs look cheap or generic.",
+      "category": "Misc",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/minimalist-ui",
+      "name": "minimalist-ui",
+      "description": "Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows.",
+      "category": "Misc",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/redesign-existing-projects",
+      "name": "redesign-existing-projects",
+      "description": "Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla CSS.",
+      "category": "Misc",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/stop-slop",
+      "name": "stop-slop",
+      "description": "Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells.",
+      "category": "Misc",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/to-prd",
+      "name": "to-prd",
+      "description": "Turn the current conversation context into a PRD and publish it to the project issue tracker. Use when user wants to create a PRD from the current context.",
+      "category": "Misc",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/ubiquitous-language",
+      "name": "ubiquitous-language",
+      "description": "Extract a DDD-style ubiquitous language glossary from the current conversation, flagging ambiguities and proposing canonical terms. Saves to UBIQUITOUS_LANGUAGE.md. Use when user wants to define domain terms, build a glossary, harden terminology, create a ubiquitous language, or mentions \"domain model\" or \"DDD\".",
+      "category": "Misc",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "playground/playground",
+      "name": "playground",
+      "description": "Creates interactive HTML playgrounds — self-contained single-file explorers that let users configure something visually through controls, see a live preview, and copy out a prompt. Use when the user asks to make a playground, explorer, or interactive tool for a topic.",
+      "category": "playground",
+      "source": "plugin",
+      "plugin": "playground"
+    },
+    {
+      "id": "ponytail/ponytail",
+      "name": "ponytail",
+      "description": "Lazy senior dev mode. Forces the simplest, shortest solution that works: YAGNI, stdlib first, no unrequested abstractions.",
+      "category": "ponytail",
+      "source": "plugin",
+      "plugin": "ponytail"
+    },
+    {
+      "id": "ponytail/ponytail-audit",
+      "name": "ponytail-audit",
+      "description": "Audit the whole repo for over-engineering. A ranked list of what to delete, simplify, or replace with stdlib or native features.",
+      "category": "ponytail",
+      "source": "plugin",
+      "plugin": "ponytail"
+    },
+    {
+      "id": "ponytail/ponytail-debt",
+      "name": "ponytail-debt",
+      "description": "Harvest every ponytail: shortcut comment into one debt ledger, so deferrals get tracked instead of forgotten. One-shot report.",
+      "category": "ponytail",
+      "source": "plugin",
+      "plugin": "ponytail"
+    },
+    {
+      "id": "ponytail/ponytail-gain",
+      "name": "ponytail-gain",
+      "description": "Show ponytail measured impact as a scoreboard: less code, less cost, more speed, from the benchmark medians. One-shot display.",
+      "category": "ponytail",
+      "source": "plugin",
+      "plugin": "ponytail"
+    },
+    {
+      "id": "ponytail/ponytail-help",
+      "name": "ponytail-help",
+      "description": "Quick reference for ponytail's modes, skills, and commands. One-shot display.",
+      "category": "ponytail",
+      "source": "plugin",
+      "plugin": "ponytail"
+    },
+    {
+      "id": "ponytail/ponytail-review",
+      "name": "ponytail-review",
+      "description": "Review a diff for over-engineering. Finds what to delete: reinvented stdlib, needless deps, speculative abstractions. One line per finding.",
+      "category": "ponytail",
+      "source": "plugin",
+      "plugin": "ponytail"
+    },
+    {
+      "id": "sentry/sentry-android-sdk",
+      "name": "sentry-android-sdk",
+      "description": "Full Sentry SDK setup for Android. Use when asked to \"add Sentry to Android\", \"install sentry-android\", \"setup Sentry in Android\", or configure error monitoring, tracing, profiling, session replay, or logging for Android applications. Supports Kotlin and Java codebases.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-browser-sdk",
+      "name": "sentry-browser-sdk",
+      "description": "Full Sentry SDK setup for browser JavaScript. Use when asked to \"add Sentry to a website\", \"install @sentry/browser\", or configure error monitoring, tracing, session replay, or logging for vanilla JavaScript, jQuery, static sites, or WordPress.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-cloudflare-sdk",
+      "name": "sentry-cloudflare-sdk",
+      "description": "Full Sentry SDK setup for Cloudflare Workers and Pages. Use when asked to \"add Sentry to Cloudflare Workers\", \"install @sentry/cloudflare\", or configure error monitoring, tracing, logging, crons, or AI monitoring for Cloudflare Workers, Pages, Durable Objects, Queues, Workflows, or Hono on Cloudflare.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-cocoa-sdk",
+      "name": "sentry-cocoa-sdk",
+      "description": "Full Sentry SDK setup for Apple platforms (iOS, macOS, tvOS, watchOS, visionOS). Use when asked to \"add Sentry to iOS\", \"add Sentry to Swift\", \"install sentry-cocoa\", or configure error monitoring, tracing, profiling, session replay, logging, or metrics for Apple applications. Supports SwiftUI and UIKit.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-code-review",
+      "name": "sentry-code-review",
+      "description": "Analyze and resolve Sentry comments on GitHub Pull Requests. Use this when asked to review or fix issues identified by Sentry in PR comments. Can review specific PRs by number or automatically find recent PRs with Sentry feedback.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-create-alert",
+      "name": "sentry-create-alert",
+      "description": "Create Sentry alerts using the workflow engine API. Use when asked to create alerts, set up notifications, configure issue priority alerts, or build workflow automations. Supports email, Slack, PagerDuty, Discord, and other notification actions.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-dotnet-sdk",
+      "name": "sentry-dotnet-sdk",
+      "description": "Full Sentry SDK setup for .NET. Use when asked to \"add Sentry to .NET\", \"install Sentry for C#\", or configure error monitoring, tracing, profiling, logging, or crons for ASP.NET Core, MAUI, WPF, WinForms, Blazor, Azure Functions, or any other .NET application.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-elixir-sdk",
+      "name": "sentry-elixir-sdk",
+      "description": "Full Sentry SDK setup for Elixir. Use when asked to \"add Sentry to Elixir\", \"install sentry for Elixir\", or configure error monitoring, tracing, logging, or crons for Elixir, Phoenix, or Plug applications. Supports Phoenix, Plug, LiveView, Oban, and Quantum.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-feature-setup",
+      "name": "sentry-feature-setup",
+      "description": "Configure specific Sentry features beyond basic SDK setup. Use when asked to monitor AI/LLM calls, set up OpenTelemetry pipelines, create alerts and notifications, or enable span streaming.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-fix-issues",
+      "name": "sentry-fix-issues",
+      "description": "Find and fix issues from Sentry using MCP. Use when asked to fix Sentry errors, debug production issues, investigate exceptions, or resolve bugs reported in Sentry. Methodically analyzes stack traces, breadcrumbs, traces, and context to identify root causes.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-flutter-sdk",
+      "name": "sentry-flutter-sdk",
+      "description": "Full Sentry SDK setup for Flutter and Dart. Use when asked to \"add Sentry to Flutter\", \"install sentry_flutter\", \"setup Sentry in Dart\", or configure error monitoring, tracing, profiling, session replay, or logging for Flutter applications. Supports Android, iOS, macOS, Linux, Windows, and Web.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-go-sdk",
+      "name": "sentry-go-sdk",
+      "description": "Full Sentry SDK setup for Go. Use when asked to \"add Sentry to Go\", \"install sentry-go\", \"setup Sentry in Go\", or configure error monitoring, tracing, logging, metrics, or crons for Go applications. Supports net/http, Gin, Echo, Fiber, FastHTTP, Iris, Negroni, and gRPC.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-instrumentation-guide",
+      "name": "sentry-instrumentation-guide",
+      "description": "Decide which Sentry signal to reach for when instrumenting code — error, span, span attribute, log, or metric. Use when adding instrumentation and unsure whether something should be a log vs a span vs a metric, when deciding \"what to instrument where\", when reviewing instrumentation for gaps, or when a coding agent needs a rule for choosing between errors, traces, logs, and metrics. This skill decides WHAT to emit; the sentry-*-sdk skills handle HOW to set each pillar up.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-nestjs-sdk",
+      "name": "sentry-nestjs-sdk",
+      "description": "Full Sentry SDK setup for NestJS. Use when asked to \"add Sentry to NestJS\", \"install @sentry/nestjs\", \"setup Sentry in NestJS\", or configure error monitoring, tracing, profiling, logging, metrics, crons, or AI monitoring for NestJS applications. Supports Express and Fastify adapters, GraphQL, microservices, WebSockets, and background jobs.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-nextjs-sdk",
+      "name": "sentry-nextjs-sdk",
+      "description": "Full Sentry SDK setup for Next.js. Use when asked to \"add Sentry to Next.js\", \"install @sentry/nextjs\", or configure error monitoring, tracing, session replay, logging, profiling, AI monitoring, or crons for Next.js applications. Supports Next.js 13+ with App Router and Pages Router.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-node-sdk",
+      "name": "sentry-node-sdk",
+      "description": "Full Sentry SDK setup for Node.js, Bun, and Deno. Use when asked to \"add Sentry to Node.js\", \"add Sentry to Bun\", \"add Sentry to Deno\", \"install @sentry/node\", \"@sentry/bun\", or \"@sentry/deno\", or configure error monitoring, tracing, logging, profiling, metrics, crons, or AI monitoring for server-side JavaScript/TypeScript runtimes.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-otel-exporter-setup",
+      "name": "sentry-otel-exporter-setup",
+      "description": "Configure the OpenTelemetry Collector with Sentry Exporter for multi-project routing and automatic project creation. Use when setting up OTel with Sentry, configuring collector pipelines for traces and logs, or routing telemetry from multiple services to Sentry projects.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-php-sdk",
+      "name": "sentry-php-sdk",
+      "description": "Full Sentry SDK setup for PHP. Use when asked to \"add Sentry to PHP\", \"install sentry/sentry\", \"setup Sentry in PHP\", or configure error monitoring, tracing, profiling, logging, metrics, or crons for PHP applications. Supports plain PHP, Laravel, and Symfony.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-pr-code-review",
+      "name": "sentry-pr-code-review",
+      "description": "Review a project's PRs to check for issues detected in code review by Seer Bug Prediction. Use when asked to review or fix issues identified by Sentry in PR comments, or to find recent PRs with Sentry feedback.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-python-sdk",
+      "name": "sentry-python-sdk",
+      "description": "Full Sentry SDK setup for Python. Use when asked to \"add Sentry to Python\", \"install sentry-sdk\", \"setup Sentry in Python\", or configure error monitoring, tracing, profiling, logging, metrics, crons, or AI monitoring for Python applications. Supports Django, Flask, FastAPI, Celery, Starlette, AIOHTTP, Tornado, and more.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-react-native-sdk",
+      "name": "sentry-react-native-sdk",
+      "description": "Full Sentry SDK setup for React Native and Expo. Use when asked to \"add Sentry to React Native\", \"install @sentry/react-native\", \"setup Sentry in Expo\", or configure error monitoring, tracing, profiling, session replay, or logging for React Native applications. Supports Expo managed, Expo bare, and vanilla React Native.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-react-router-framework-sdk",
+      "name": "sentry-react-router-framework-sdk",
+      "description": "Full Sentry SDK setup for React Router Framework mode. Use when asked to \"add Sentry to React Router Framework\", \"install @sentry/react-router\", or configure error monitoring, tracing, profiling, session replay, logs, or user feedback for a React Router v7 framework app.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-react-sdk",
+      "name": "sentry-react-sdk",
+      "description": "Full Sentry SDK setup for React. Use when asked to \"add Sentry to React\", \"install @sentry/react\", or configure error monitoring, tracing, session replay, profiling, or logging for React applications. Supports React 16+, React Router v5-v7 non-framework mode, TanStack Router, Redux, Vite, and webpack.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-ruby-sdk",
+      "name": "sentry-ruby-sdk",
+      "description": "Full Sentry SDK setup for Ruby. Use when asked to add Sentry to Ruby, install sentry-ruby, setup Sentry in Rails/Sinatra/Rack, or configure error monitoring, tracing, logging, metrics, profiling, or crons for Ruby applications. Also handles migration from AppSignal, Honeybadger, Bugsnag, Rollbar, or Airbrake. Supports Rails, Sinatra, Rack, Sidekiq, and Resque.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-sdk-setup",
+      "name": "sentry-sdk-setup",
+      "description": "Set up Sentry in any language or framework. Detects the user's platform and loads the right SDK skill. Use when asked to add Sentry, install an SDK, or set up error monitoring in a project.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-sdk-skill-creator",
+      "name": "sentry-sdk-skill-creator",
+      "description": "Create a complete Sentry SDK skill bundle for any platform. Use when asked to \"create an SDK skill\", \"add a new platform skill\", \"write a Sentry skill for X\", or build a new sentry-<platform>-sdk skill bundle with wizard flow and feature reference files.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-sdk-upgrade",
+      "name": "sentry-sdk-upgrade",
+      "description": "Upgrade the Sentry JavaScript SDK across major versions. Use when asked to upgrade Sentry, migrate to a newer version, fix deprecated Sentry APIs, or resolve breaking changes after a Sentry version bump.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-setup-ai-monitoring",
+      "name": "sentry-setup-ai-monitoring",
+      "description": "Setup Sentry AI Agent Monitoring in any project. Use when asked to monitor LLM calls, track AI agents, track conversations, or instrument OpenAI/Anthropic/Vercel AI/LangChain/Google GenAI/Pydantic AI. Detects installed AI SDKs and configures appropriate integrations.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-span-streaming-js",
+      "name": "sentry-span-streaming-js",
+      "description": "Migrate JavaScript SDK to Sentry span streaming (span-first trace lifecycle). Use when asked to \"enable span streaming\", \"migrate to span streaming\", \"use traceLifecycle stream\", \"add spanStreamingIntegration\", or switch from transaction-based to streamed span delivery in a JavaScript project.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-span-streaming-python",
+      "name": "sentry-span-streaming-python",
+      "description": "Migrate Python SDK to Sentry span streaming (span-first trace lifecycle). Use when asked to \"enable span streaming\", \"migrate to span streaming\", \"use trace_lifecycle stream\", or switch from transaction-based to streamed span delivery in a Python project.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-svelte-sdk",
+      "name": "sentry-svelte-sdk",
+      "description": "Full Sentry SDK setup for Svelte and SvelteKit. Use when asked to \"add Sentry to Svelte\", \"add Sentry to SvelteKit\", \"install @sentry/sveltekit\", or configure error monitoring, tracing, session replay, or logging for Svelte or SvelteKit applications.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-tanstack-start-sdk",
+      "name": "sentry-tanstack-start-sdk",
+      "description": "Full Sentry SDK setup for TanStack Start React. Use when asked to \"add Sentry to TanStack Start\", \"install @sentry/tanstackstart-react\", or configure error monitoring, tracing, session replay, logs, or user feedback in a TanStack Start React app.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "sentry/sentry-workflow",
+      "name": "sentry-workflow",
+      "description": "Fix production issues and review code with Sentry context. Use when asked to fix Sentry errors, debug issues, triage exceptions, review PR comments from Sentry, or resolve bugs.",
+      "category": "sentry",
+      "source": "plugin",
+      "plugin": "sentry"
+    },
+    {
+      "id": "personal/competitive-landscape",
+      "name": "competitive-landscape",
+      "description": "Map SEO market leaders, winning content themes, keyword coverage, backlinks, and strategic gaps.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/competitor-analysis",
+      "name": "competitor-analysis",
+      "description": "Analyze one competitor's organic footprint, ranking keywords, content themes, backlinks, and gaps.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/daily-seo-content",
+      "name": "daily-seo-content",
+      "description": "Daily AI/dev-trend SEO blog ship for rohitraj.tech. Aggregates today's breakout AI signal (MCP servers, agent frameworks, model releases, dev-tool launches, trending GitHub repos, Anthropic/OpenAI/Google announcements, HN front-page AI threads, r/LocalLLaMA drops, Product Hunt + Hugging Face trending), picks one topic, drafts + writes a Zod-valid BlogPost — deep-dive on Mon/Wed/Fri/Sat, \"This week in AI dev\" roundup on Tue/Thu — generates SEO cover image via on-device open-weights diffusion (mflux/MLX — FLUX.2-klein primary; Z-Image-Turbo wired but gated off pending an mflux fix) with a local Ollama art-direction fallback (remote providers legacy), registers in index.ts + llms.txt, typechecks, builds, commits, pushes, triggers Vercel prod deploy. Use when user says \"daily seo\", \"ship today's blog\", \"AI trend post\", \"MCP post\", \"trending GitHub\", or runs `/daily-seo-content`.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/fable-skill-forge",
+      "name": "fable-skill-forge",
+      "description": "Generate domain-specific Claude Code skills that bake Fable 5-grade reasoning and efficiency discipline directly into the workflow, so smaller models (Opus 4.8, Sonnet) execute the domain task with frontier-level rigor. Use when the user says \"create a skill for X\", \"make a fable skill\", \"forge a skill\", or wants a repeatable domain workflow (deploys, content pipelines, research tasks, project-specific dev loops) captured as a skill.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/hunt",
+      "name": "hunt",
+      "description": "Daily lead hunt + auto-pitch via Gmail SMTP. Scrapes HN/Reddit/Jobicy/Himalayas/RemoteOK + Adzuna API (19 countries free tier) + Firecrawl boards for jobs and HN/Reddit/IH for cofounder leads. DIY email-finder (permute + MX + SMTP-verify) replaces Apify (removed 2026-05-16). Ranks via project DB scraped from rohitraj.tech, drafts per-lead pitches, fires up to 100 emails/day (target). State tracked at ~/.freelance-hunt/ (state dir name preserved across rename for history continuity). Trigger phrases — \"hunt\", \"find jobs\", \"find cofounders\", \"send pitches\", \"auto pitch\", \"run hunt\", \"/hunt\", \"/hunt auto\".",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/imagegen-frontend-mobile",
+      "name": "imagegen-frontend-mobile",
+      "description": "Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-platform mobile products. Prioritizes clean hierarchy, comfortably readable text, strong multi-screen consistency, controlled color palettes, non-generic creative direction, textured surfaces, image-led composition, tasteful custom iconography, and clean phone mockup framing. By default, screens should be shown inside a subtle premium iPhone or similar phone mockup with a visible frame, while the main focus stays on the app content itself. This skill generates images only. It does not write code.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/keyword-clustering",
+      "name": "keyword-clustering",
+      "description": "Cluster keywords by intent and map them to existing or proposed pages.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/keyword-research",
+      "name": "keyword-research",
+      "description": "Discover keyword opportunities, evaluate metrics and SERPs, and save/tag promising terms.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/link-prospecting",
+      "name": "link-prospecting",
+      "description": "Find link prospects, discover contact paths, and draft outreach from SERPs and backlink signals.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/linkedin-post",
+      "name": "linkedin-post",
+      "description": "Draft a LinkedIn post in Rohit's own storytelling voice (bold-unicode hook, personal scene, em-dash bullets, mission close) with his website/GitHub/hashtag details baked in. Use when the user says \"linkedin post\", \"draft a linkedin post\", \"write a post for <product>\", \"post about X on linkedin\", \"linkedin post for <agent>\", or runs /linkedin-post. Especially for announcing one of his AI agents/products (mcpguard, dispatchr, clauseguard, finscope, prospectr, cadence, geo-engine/EchoRank, meshcraft, ClinicAI, etc.). Also accepts a YouTube / Shorts URL — pulls the video transcript (no API key) and drafts a post from it in his voice (\"turn this Short into a post\", \"make a linkedin post from this video\"). Every post is logged to his LLM-wiki vault at Documents/wiki/linkedin/.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/myfinancial-blog-post",
+      "name": "myfinancial-blog-post",
+      "description": "Research a trending Indian personal-finance topic by mining competitor + viral posts, draft an SEO-optimised blog in the MyFinancial house format, generate a cover image, and publish to DynamoDB via the admin API. Use whenever the user says \"write a blog\", \"publish a blog\", \"new blog post\", \"trending blog\", \"myfinancial blog\", \"find viral finance topic\", \"/myfinancial-blog\", or gives a topic / competitor URL and wants it turned into a published post. Also use when the user names a competitor (ClearTax, Groww, ET Wealth, LiveMint Money, Zerodha Varsity, Cube Wealth, Scripbox, etc.) and asks to \"beat their post\" or \"do better than X\".",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/seo-coach",
+      "name": "seo-coach",
+      "description": "Enter a friendly OpenSEO coach mode that explains workflows, recommends next steps, and helps users use agents, web search, scraping, and MCP data effectively.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "personal/seo-project-setup",
+      "name": "seo-project-setup",
+      "description": "Set up a durable local SEO workspace with project context, notes, goals, positioning, preferences, MCP checks, and Search Console data intake.",
+      "category": "SEO",
+      "source": "personal",
+      "plugin": null
+    },
+    {
+      "id": "skill-creator/skill-creator",
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "category": "skill-creator",
+      "source": "plugin",
+      "plugin": "skill-creator"
+    },
+    {
+      "id": "supabase/supabase",
+      "name": "supabase",
+      "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, SvelteKit, Astro, Remix; auth issues (login, logout, sessions, JWT, cookies, getSession, getUser, getClaims, RLS); Supabase CLI or MCP server; schema changes, migrations, security audits, Postgres extensions (pg_graphql, pg_cron, pg_vector).",
+      "category": "supabase",
+      "source": "plugin",
+      "plugin": "supabase"
+    },
+    {
+      "id": "supabase/supabase-postgres-best-practices",
+      "name": "supabase-postgres-best-practices",
+      "description": "Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations.",
+      "category": "supabase",
+      "source": "plugin",
+      "plugin": "supabase"
+    },
+    {
+      "id": "superpowers/brainstorming",
+      "name": "brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/dispatching-parallel-agents",
+      "name": "dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/executing-plans",
+      "name": "executing-plans",
+      "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/finishing-a-development-branch",
+      "name": "finishing-a-development-branch",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/receiving-code-review",
+      "name": "receiving-code-review",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/requesting-code-review",
+      "name": "requesting-code-review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/subagent-driven-development",
+      "name": "subagent-driven-development",
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/systematic-debugging",
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/test-driven-development",
+      "name": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/using-git-worktrees",
+      "name": "using-git-worktrees",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/using-superpowers",
+      "name": "using-superpowers",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/verification-before-completion",
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/writing-plans",
+      "name": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "superpowers/writing-skills",
+      "name": "writing-skills",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "category": "superpowers",
+      "source": "plugin",
+      "plugin": "superpowers"
+    },
+    {
+      "id": "tavily/tavily-best-practices",
+      "name": "tavily-best-practices",
+      "description": "Build production-ready Tavily integrations with best practices baked in. Reference documentation for developers using coding assistants (Claude Code, Cursor, etc.) to implement web search, content extraction, crawling, and research in agentic workflows, RAG systems, or autonomous agents.",
+      "category": "tavily",
+      "source": "plugin",
+      "plugin": "tavily"
+    },
+    {
+      "id": "tavily/tavily-cli",
+      "name": "tavily-cli",
+      "description": "|",
+      "category": "tavily",
+      "source": "plugin",
+      "plugin": "tavily"
+    },
+    {
+      "id": "tavily/tavily-crawl",
+      "name": "tavily-crawl",
+      "description": "|",
+      "category": "tavily",
+      "source": "plugin",
+      "plugin": "tavily"
+    },
+    {
+      "id": "tavily/tavily-dynamic-search",
+      "name": "tavily-dynamic-search",
+      "description": "|",
+      "category": "tavily",
+      "source": "plugin",
+      "plugin": "tavily"
+    },
+    {
+      "id": "tavily/tavily-extract",
+      "name": "tavily-extract",
+      "description": "|",
+      "category": "tavily",
+      "source": "plugin",
+      "plugin": "tavily"
+    },
+    {
+      "id": "tavily/tavily-map",
+      "name": "tavily-map",
+      "description": "|",
+      "category": "tavily",
+      "source": "plugin",
+      "plugin": "tavily"
+    },
+    {
+      "id": "tavily/tavily-research",
+      "name": "tavily-research",
+      "description": "|",
+      "category": "tavily",
+      "source": "plugin",
+      "plugin": "tavily"
+    },
+    {
+      "id": "tavily/tavily-search",
+      "name": "tavily-search",
+      "description": "|",
+      "category": "tavily",
+      "source": "plugin",
+      "plugin": "tavily"
+    },
+    {
+      "id": "vercel/ai-gateway",
+      "name": "ai-gateway",
+      "description": "Vercel AI Gateway expert guidance. Use when configuring model routing, provider failover, cost tracking, or managing multiple AI providers through a unified API.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/ai-sdk",
+      "name": "ai-sdk",
+      "description": "Vercel AI SDK expert guidance. Use when building AI-powered features — chat interfaces, text generation, structured output, tool calling, agents, MCP integration, streaming, embeddings, reranking, image generation, or working with any LLM provider.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/auth",
+      "name": "auth",
+      "description": "Authentication integration guidance — Clerk (native Vercel Marketplace), Descope, and Auth0 setup for Next.js applications. Covers middleware auth patterns, sign-in/sign-up flows, and Marketplace provisioning. Use when implementing user authentication.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/benchmark-agents",
+      "name": "benchmark-agents",
+      "description": "Advanced AI agent benchmark scenarios that push Vercel's cutting-edge platform features — Workflow DevKit, AI Gateway, MCP, Chat SDK, Queues, Flags, Sandbox, and multi-agent orchestration. Designed to stress-test skill injection for complex, multi-system builds.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/benchmark-e2e",
+      "name": "benchmark-e2e",
+      "description": "End-to-end benchmark suite for vercel-plugin. Runs realistic projects through skill injection, launches dev servers, verifies everything works, analyzes conversation logs, and produces an improvement report for overnight self-improvement loops.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/benchmark-sandbox",
+      "name": "benchmark-sandbox",
+      "description": "Run vercel-plugin eval scenarios in Vercel Sandboxes instead of local WezTerm panels. Provisions ephemeral microVMs with Claude Code + plugin pre-installed, runs benchmark prompts, extracts hook artifacts, and produces coverage reports.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/benchmark-testing",
+      "name": "benchmark-testing",
+      "description": "Create and launch benchmark test projects to exercise vercel-plugin skill injection across realistic scenarios. Sets up isolated directories, installs the plugin, and spawns WezTerm panes running Claude Code with crafted prompts.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/bootstrap",
+      "name": "bootstrap",
+      "description": "Project bootstrapping orchestrator for repos that depend on Vercel-linked resources (databases, auth, and managed integrations). Use when setting up or repairing a repository so linking, environment provisioning, env pulls, and first-run db/dev commands happen in the correct safe order.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/chat-sdk",
+      "name": "chat-sdk",
+      "description": "Vercel Chat SDK expert guidance. Use when building multi-platform chat bots — Slack, Telegram, Microsoft Teams, Discord, Google Chat, GitHub, Linear — with a single codebase. Covers the Chat class, adapters, threads, messages, cards, modals, streaming, state management, and webhook setup.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/deployments-cicd",
+      "name": "deployments-cicd",
+      "description": "Vercel deployment and CI/CD expert guidance. Use when deploying, promoting, rolling back, inspecting deployments, building with --prebuilt, or configuring CI workflow files for Vercel.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/env-vars",
+      "name": "env-vars",
+      "description": "Vercel environment variable expert guidance. Use when working with .env files, vercel env commands, OIDC tokens, or managing environment-specific configuration.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/knowledge-update",
+      "name": "knowledge-update",
+      "description": "Corrects outdated LLM knowledge about the Vercel platform and introduces new products. Injected at session start.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/marketplace",
+      "name": "marketplace",
+      "description": "Vercel Marketplace expert guidance — discovering, installing, and managing integrations via the `vercel integration` CLI, with auto-provisioned environment variables and unified billing. Use when consuming third-party services on Vercel.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/microfrontends",
+      "name": "microfrontends",
+      "description": "Guide for building, configuring, and deploying microfrontends on Vercel. Use this skill when the user mentions microfrontends, multi-zones, splitting an app across teams, independent deployments, cross-app routing, incremental migration, composing multiple frontends under one domain, microfrontends.json, @vercel/microfrontends, the microfrontends local proxy, or path-based routing between Vercel projects. Also use when the user asks about shared layouts across projects, navigation between microfrontends, fallback environments, asset prefixes, or feature flag controlled routing.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/next-best-practices",
+      "name": "next-best-practices",
+      "description": "Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route handlers, image/font optimization, bundling",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/next-cache-components",
+      "name": "next-cache-components",
+      "description": "Next.js 16 Cache Components guidance — PPR, use cache directive, cacheLife, cacheTag, updateTag, and migration from unstable_cache. Use when implementing partial prerendering, caching strategies, or migrating from older Next.js cache patterns.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/next-forge",
+      "name": "next-forge",
+      "description": "next-forge expert guidance — production-grade Turborepo monorepo SaaS starter by Vercel. Use when working in a next-forge project, scaffolding with `npx next-forge init`, or editing @repo/* workspace packages.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/next-upgrade",
+      "name": "next-upgrade",
+      "description": "Upgrade Next.js to the latest version following official migration guides and codemods. Use when upgrading Next.js versions, running codemods, or migrating between major releases.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/nextjs",
+      "name": "nextjs",
+      "description": "Next.js App Router expert guidance. Use when building, debugging, or architecting Next.js applications — routing, Server Components, Server Actions, Cache Components, layouts, middleware/proxy, data fetching, rendering strategies, and deployment on Vercel.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/plugin-audit",
+      "name": "plugin-audit",
+      "description": "Audit vercel-plugin performance on real-world projects. Extracts tool calls from Claude Code conversation logs, tests hook matching against actual inputs, identifies pattern coverage gaps, and checks plugin cache staleness. Use when asked to audit, test, or investigate plugin skill injection on a real project.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/react-best-practices",
+      "name": "react-best-practices",
+      "description": "React best-practices reviewer for TSX files. Triggers after editing multiple TSX components to run a condensed quality checklist covering component structure, hooks usage, accessibility, performance, and TypeScript patterns.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/release",
+      "name": "release",
+      "description": "Release vercel-plugin — run gates, bump version, generate artifacts, commit, and push. Use when asked to \"release\", \"ship\", \"bump and push\", or \"cut a release\".",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/routing-middleware",
+      "name": "routing-middleware",
+      "description": "Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, and Bun runtimes. Use when intercepting requests at the platform level.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/runtime-cache",
+      "name": "runtime-cache",
+      "description": "Vercel Runtime Cache API guidance — ephemeral per-region key-value cache with tag-based invalidation. Shared across Functions, Routing Middleware, and Builds. Use when implementing caching strategies beyond framework-level caching.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/shadcn",
+      "name": "shadcn",
+      "description": "shadcn/ui expert guidance — CLI, component installation, composition patterns, custom registries, theming, Tailwind CSS integration, and high-quality interface design. Use when initializing shadcn, adding components, composing product UI, building custom registries, configuring themes, or troubleshooting component issues.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/turbopack",
+      "name": "turbopack",
+      "description": "Turbopack expert guidance. Use when configuring the Next.js bundler, optimizing HMR, debugging build issues, or understanding the Turbopack vs Webpack differences.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/vercel-agent",
+      "name": "vercel-agent",
+      "description": "Vercel Agent guidance — AI-powered code review, incident investigation, and SDK installation. Automates PR analysis and anomaly debugging. Use when configuring or understanding Vercel's AI development tools.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/vercel-cli",
+      "name": "vercel-cli",
+      "description": "Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, querying metrics, managing domains, or interacting with the Vercel platform from the command line.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/vercel-connect",
+      "name": "vercel-connect",
+      "description": "Vercel Connect expert guidance — securely obtain scoped OAuth tokens for third-party services (Slack, GitHub, MCP servers, OAuth, Snowflake) on behalf of apps or users via Vercel OIDC. Use when wiring up third-party API access, connecting to MCP servers, sending Slack messages, accessing GitHub APIs, receiving webhook events from Slack/Linear/GitHub and forwarding them to your agents and apps, or building Eve agent connections.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/vercel-firewall",
+      "name": "vercel-firewall",
+      "description": "Vercel Firewall expert guidance — automatic DDoS mitigation, the Vercel WAF (custom rules, IP blocking, managed rulesets, rate limiting), Attack Mode, system bypass, bot management, and the `vercel firewall` CLI. Use when configuring platform-level security, responding to attacks, or staging firewall rules.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/vercel-functions",
+      "name": "vercel-functions",
+      "description": "Vercel Functions expert guidance — Serverless Functions, Edge Functions, Fluid Compute, streaming, Cron Jobs, and runtime configuration. Use when configuring, debugging, or optimizing server-side code running on Vercel.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/vercel-plugin-eval",
+      "name": "vercel-plugin-eval",
+      "description": "Run live eval sessions against the vercel-plugin to verify hook behavior, skill injection, dedup correctness, and coverage. Launches real Claude Code sessions via WezTerm, monitors debug logs, and produces a structured coverage report.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/vercel-react-best-practices",
+      "name": "vercel-react-best-practices",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/vercel-sandbox",
+      "name": "vercel-sandbox",
+      "description": "Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted code safely. Supports AI agents, code generation, and experimentation. Use when executing user-generated or AI-generated code in isolation.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/vercel-storage",
+      "name": "vercel-storage",
+      "description": "Vercel storage expert guidance — Blob, Edge Config, and Marketplace storage (Neon Postgres, Upstash Redis). Use when choosing, configuring, or using data storage with Vercel applications.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/verification",
+      "name": "verification",
+      "description": "Full-story verification — infers what the user is building, then verifies the complete flow end-to-end: browser → API → data → response. Triggers on dev server start and 'why isn't this working' signals.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "vercel/workflow",
+      "name": "workflow",
+      "description": "Vercel Workflow DevKit (WDK) expert guidance. Use when building durable workflows, long-running tasks, API routes or agents that need pause/resume, retries, step-based execution, or crash-safe orchestration with Vercel Workflow.",
+      "category": "vercel",
+      "source": "plugin",
+      "plugin": "vercel"
+    },
+    {
+      "id": "youdotcom-agent-skills/1password",
+      "name": "1password",
+      "description": "Set up and use 1Password CLI (op). Use when installing the CLI, enabling desktop app integration, signing in (single or multi-account), or reading/injecting/running secrets via op.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/acp-router",
+      "name": "acp-router",
+      "description": "Route plain-language requests for Pi, Claude Code, Codex, Cursor, Copilot, OpenClaw ACP, OpenCode, Gemini CLI, Qwen, Kiro, Kimi, iFlow, Factory Droid, Kilocode, or ACP harness work into either OpenClaw ACP runtime sessions or direct acpx-driven sessions (\"telephone game\" flow). For coding-agent thread requests, read this skill first, then use only `sessions_spawn` for thread creation.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/add-skill",
+      "name": "add-skill",
+      "description": "|",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/agent-eval-harness",
+      "name": "agent-eval-harness",
+      "description": "CLI tool for capturing agent trajectories. Execute prompts against headless CLI agents via schema-driven adapters, capture full trajectories (tools, thoughts, plans), and output structured JSONL for downstream scoring.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/apple-notes",
+      "name": "apple-notes",
+      "description": "Manage Apple Notes via the `memo` CLI on macOS (create, view, edit, delete, search, move, and export notes). Use when a user asks OpenClaw to add a note, list notes, search notes, or manage note folders.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/apple-reminders",
+      "name": "apple-reminders",
+      "description": "Manage Apple Reminders via remindctl CLI (list, add, edit, complete, delete). Supports lists, date filters, and JSON/plain output.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/bear-notes",
+      "name": "bear-notes",
+      "description": "Create, search, and manage Bear notes via grizzly CLI.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/blogwatcher",
+      "name": "blogwatcher",
+      "description": "Monitor blogs and RSS/Atom feeds for updates using the blogwatcher CLI.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/blucli",
+      "name": "blucli",
+      "description": "BluOS CLI (blu) for discovery, playback, grouping, and volume.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/bluebubbles",
+      "name": "bluebubbles",
+      "description": "Use when you need to send or manage iMessages via BlueBubbles (recommended iMessage integration). Calls go through the generic message tool with channel=\"bluebubbles\".",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/camsnap",
+      "name": "camsnap",
+      "description": "Capture frames or clips from RTSP/ONVIF cameras.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/canvas",
+      "name": "canvas",
+      "description": "Display HTML content on connected OpenClaw nodes (Mac app, iOS, Android).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/clawhub",
+      "name": "clawhub",
+      "description": "Use the ClawHub CLI to search, install, update, and publish agent skills from clawhub.com. Use when you need to fetch new skills on the fly, sync installed skills to latest or a specific version, or publish new/updated skill folders with the npm-installed clawhub CLI.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/code-documentation",
+      "name": "code-documentation",
+      "description": "TSDoc standards for TypeScript/JavaScript code. Automatically invoked when writing, reviewing, or editing any TSDoc comments, code documentation, or API documentation. (project)",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/coding-agent",
+      "name": "coding-agent",
+      "description": "Delegate coding tasks to Codex, Claude Code, or Pi agents via background process. Use when: (1) building/creating new features or apps, (2) reviewing PRs (spawn in temp dir), (3) refactoring large codebases, (4) iterative coding that needs file exploration. NOT for: simple one-liner fixes (just edit), reading code (use read tool), thread-bound ACP harness requests in chat (for example spawn/run Codex or Claude Code in a Discord thread; use sessions_spawn with runtime:\"acp\"), or any work in ~/clawd workspace (never spawn agents here). Claude Code: use --print --permission-mode bypassPermissions (no PTY). Codex/Pi/OpenCode: pty:true required.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/create-seed-skill",
+      "name": "create-seed-skill",
+      "description": "|",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/diffs",
+      "name": "diffs",
+      "description": "Use the diffs tool to produce real, shareable diffs (viewer URL, file artifact, or both) instead of manual edit summaries.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/discord",
+      "name": "discord",
+      "description": "Discord ops via the message tool (channel=discord).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/dotenv",
+      "name": "dotenv",
+      "description": "Load environment variables from a .env file into process.env for Node.js applications. Use when configuring apps with secrets, setting up local development environments, managing API keys and database uRLs, parsing .env file contents, or populating environment variables programmatically. Always use this skill when the user mentions .env, even for simple tasks like \"set up dotenv\" — the skill contains critical gotchas (encrypted keys, variable expansion, command substitution) that prevent common production issues.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/dotenvx",
+      "name": "dotenvx",
+      "description": "Use dotenvx to run commands with environment variables, manage multiple .env files, expand variables, and encrypt env files for safe commits and CI/CD.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/dynamic-resources",
+      "name": "dynamic-resources",
+      "description": "Example skill loaded from resources_discover",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/eightctl",
+      "name": "eightctl",
+      "description": "Control Eight Sleep pods (status, temperature, alarms, schedules).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/feishu-doc",
+      "name": "feishu-doc",
+      "description": "|",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/feishu-drive",
+      "name": "feishu-drive",
+      "description": "|",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/feishu-perm",
+      "name": "feishu-perm",
+      "description": "|",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/feishu-wiki",
+      "name": "feishu-wiki",
+      "description": "|",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/gemini",
+      "name": "gemini",
+      "description": "Gemini CLI for one-shot Q&A, summaries, and generation.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/gh-issues",
+      "name": "gh-issues",
+      "description": "Fetch GitHub issues, spawn sub-agents to implement fixes and open PRs, then monitor and address PR review comments. Usage: /gh-issues [owner/repo] [--label bug] [--limit 5] [--milestone v1.0] [--assignee @me] [--fork user/repo] [--watch] [--interval 5] [--reviews-only] [--cron] [--dry-run] [--model glm-5] [--notify-channel -1002381931352]",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/gifgrep",
+      "name": "gifgrep",
+      "description": "Search GIF providers with CLI/TUI, download results, and extract stills/sheets.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/github",
+      "name": "github",
+      "description": "GitHub operations via `gh` CLI: issues, PRs, CI runs, code review, API queries. Use when: (1) checking PR status or CI, (2) creating/commenting on issues, (3) listing/filtering PRs or issues, (4) viewing run logs. NOT for: complex web UI interactions requiring manual browser flows (use browser tooling when available), bulk operations across many repos (script with gh api), or when gh auth is not configured.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/gog",
+      "name": "gog",
+      "description": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/goplaces",
+      "name": "goplaces",
+      "description": "Query Google Places API (New) via the goplaces CLI for text search, place details, resolve, and reviews. Use for human-friendly place lookup or JSON output for scripts.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/headless-adapters",
+      "name": "headless-adapters",
+      "description": "Discover, create, and validate headless adapters for agent integration. Includes scaffolding tools and schema-driven compliance testing.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/healthcheck",
+      "name": "healthcheck",
+      "description": "Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/himalaya",
+      "name": "himalaya",
+      "description": "CLI to manage emails via IMAP/SMTP. Use `himalaya` to list, read, write, reply, forward, search, and organize emails from the terminal. Supports multiple accounts and message composition with MML (MIME Meta Language).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/imsg",
+      "name": "imsg",
+      "description": "iMessage/SMS CLI for listing chats, history, and sending messages via Messages.app.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/mcporter",
+      "name": "mcporter",
+      "description": "Use the mcporter CLI to list, configure, auth, and call MCP servers/tools directly (HTTP or stdio), including ad-hoc servers, config edits, and CLI/type generation.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/model-usage",
+      "name": "model-usage",
+      "description": "Use CodexBar CLI local cost usage to summarize per-model usage for Codex or Claude, including the current (most recent) model or a full model breakdown. Trigger when asked for model-level usage/cost data from codexbar, or when you need a scriptable per-model summary from codexbar cost JSON.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/nano-pdf",
+      "name": "nano-pdf",
+      "description": "Edit PDFs with natural-language instructions using the nano-pdf CLI.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/node-connect",
+      "name": "node-connect",
+      "description": "Diagnose OpenClaw node connection and pairing failures for Android, iOS, and macOS companion apps. Use when QR/setup code/manual connect fails, local Wi-Fi works but VPS/tailnet does not, or errors mention pairing required, unauthorized, bootstrap token invalid or expired, gateway.bind, gateway.remote.url, Tailscale, or plugins.entries.device-pair.config.publicUrl.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/notion",
+      "name": "notion",
+      "description": "Notion API for creating and managing pages, databases, and blocks.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/obsidian",
+      "name": "obsidian",
+      "description": "Work with Obsidian vaults (plain Markdown notes) and automate via obsidian-cli.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/obsidian-vault-maintainer",
+      "name": "obsidian-vault-maintainer",
+      "description": "Maintain an Obsidian-friendly memory wiki vault with wikilinks, frontmatter, and official Obsidian CLI awareness.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/openai-whisper",
+      "name": "openai-whisper",
+      "description": "Local speech-to-text with the Whisper CLI (no API key).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/openai-whisper-api",
+      "name": "openai-whisper-api",
+      "description": "Transcribe audio via OpenAI Audio Transcriptions API (Whisper).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/openhue",
+      "name": "openhue",
+      "description": "Control Philips Hue lights and scenes via the OpenHue CLI.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/optimize-agents-md",
+      "name": "optimize-agents-md",
+      "description": "Optimize AGENTS.md and rules for token efficiency. Auto-invoked when user asks about improving agent instructions, compressing AGENTS.md, or making rules more effective.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/oracle",
+      "name": "oracle",
+      "description": "Best practices for using the oracle CLI (prompt + file bundling, engines, sessions, and file attachment patterns).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/ordercli",
+      "name": "ordercli",
+      "description": "Foodora-only CLI for checking past orders and active order status (Deliveroo WIP).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/peekaboo",
+      "name": "peekaboo",
+      "description": "Capture and automate macOS UI with the Peekaboo CLI.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/playwright-cli",
+      "name": "playwright-cli",
+      "description": "Automate browser interactions, test web pages and work with Playwright tests.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/playwright-trace",
+      "name": "playwright-trace",
+      "description": "Inspect Playwright trace files from the command line — list actions, view requests, console, errors, snapshots and screenshots.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/prose",
+      "name": "prose",
+      "description": "OpenProse VM skill pack. Activate on any `prose` command, .prose files, or OpenProse mentions; orchestrates multi-agent workflows.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/qqbot-channel",
+      "name": "qqbot-channel",
+      "description": "QQ 频道管理技能。查询频道列表、子频道、成员、发帖、公告、日程等操作。使用 qqbot_channel_api 工具代理 QQ 开放平台 HTTP 接口，自动处理 Token 鉴权。当用户需要查看频道、管理子频道、查询成员、发布帖子/公告/日程时使用。",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/qqbot-media",
+      "name": "qqbot-media",
+      "description": "QQBot 富媒体收发能力。使用 <qqmedia> 标签，系统根据文件扩展名自动识别类型（图片/语音/视频/文件）。",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/qqbot-remind",
+      "name": "qqbot-remind",
+      "description": "QQBot 定时提醒。支持一次性和周期性提醒的创建、查询、取消。当通过 QQ 通道通信且涉及提醒/定时任务时使用。",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/review-guidelines",
+      "name": "review-guidelines",
+      "description": "Additional checks for this codebase:",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/sag",
+      "name": "sag",
+      "description": "ElevenLabs text-to-speech with mac-style say UX.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/scaffold-rules",
+      "name": "scaffold-rules",
+      "description": "Scaffold development rules for AI coding agents. Auto-invoked when user asks about setting up rules, coding conventions, or configuring their AI agent environment.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/session-logs",
+      "name": "session-logs",
+      "description": "Search and analyze your own session logs (older/parent conversations) using jq.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/sherpa-onnx-tts",
+      "name": "sherpa-onnx-tts",
+      "description": "Local text-to-speech via sherpa-onnx (offline, no cloud)",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/skill-creator",
+      "name": "skill-creator",
+      "description": "Create, edit, improve, or audit AgentSkills. Use when creating a new skill from scratch or when asked to improve, review, audit, tidy up, or clean up an existing skill or SKILL.md file. Also use when editing or restructuring a skill directory (moving files to references/ or scripts/, removing stale content, validating against the AgentSkills spec). Triggers on phrases like \"create a skill\", \"author a skill\", \"tidy up a skill\", \"improve this skill\", \"review the skill\", \"clean up the skill\", \"audit the skill\".",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/slack",
+      "name": "slack",
+      "description": "Use when you need to control Slack from OpenClaw via the slack tool, including reacting to messages or pinning/unpinning items in Slack channels or DMs.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/songsee",
+      "name": "songsee",
+      "description": "Generate spectrograms and feature-panel visualizations from audio with the songsee CLI.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/sonoscli",
+      "name": "sonoscli",
+      "description": "Control Sonos speakers (discover/status/play/volume/group).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/spotify-player",
+      "name": "spotify-player",
+      "description": "Terminal Spotify playback/search via spogo (preferred) or spotify_player.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/summarize",
+      "name": "summarize",
+      "description": "Summarize or extract text/transcripts from URLs, podcasts, and local files (great fallback for “transcribe this YouTube/video”).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/taskflow",
+      "name": "taskflow",
+      "description": "Use when work should span one or more detached tasks but still behave like one job with a single owner context. TaskFlow is the durable flow substrate under authoring layers like Lobster, ACPX, plugins, or plain code. Keep conditional logic in the caller; use TaskFlow for flow identity, child-task linkage, waiting state, revision-checked mutations, and user-facing emergence.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/taskflow-inbox-triage",
+      "name": "taskflow-inbox-triage",
+      "description": "Example TaskFlow authoring pattern for inbox triage. Use when messages need different treatment based on intent, with some routes notifying immediately, some waiting on outside answers, and others rolling into a later summary.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/tavily",
+      "name": "tavily",
+      "description": "Tavily web search, content extraction, and research tools.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/teams-anthropic-integration",
+      "name": "teams-anthropic-integration",
+      "description": ">",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/things-mac",
+      "name": "things-mac",
+      "description": "Manage Things 3 via the `things` CLI on macOS (add/update projects+todos via URL scheme; read/search/list from the local Things database). Use when a user asks OpenClaw to add a task to Things, list inbox/today/upcoming, search tasks, or inspect projects/areas/tags.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/tlon",
+      "name": "tlon",
+      "description": "Interact with Tlon/Urbit API. Use for reading activity, message history, contacts, channels, and groups. Also for group/channel administration, profile management, and exposing content to the clearweb.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/tmux",
+      "name": "tmux",
+      "description": "Remote-control tmux sessions for interactive CLIs by sending keystrokes and scraping pane output.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/trello",
+      "name": "trello",
+      "description": "Manage Trello boards, lists, and cards via the Trello REST API.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/typescript-lsp",
+      "name": "typescript-lsp",
+      "description": "Search TypeScript SYMBOLS (functions, types, classes) - NOT text. Use Glob to find files, Grep for text search, LSP for symbol search. Provides type-aware results that understand imports, exports, and relationships.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/validate-skill",
+      "name": "validate-skill",
+      "description": "Validate skill directories against AgentSkills spec",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/video-frames",
+      "name": "video-frames",
+      "description": "Extract frames or short clips from videos using ffmpeg.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/voice-call",
+      "name": "voice-call",
+      "description": "Start voice calls via the OpenClaw voice-call plugin.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/wacli",
+      "name": "wacli",
+      "description": "Send WhatsApp messages to other people or search/sync WhatsApp history via the wacli CLI (not for normal user chats).",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/weather",
+      "name": "weather",
+      "description": "Get current weather and forecasts via wttr.in or Open-Meteo. Use when: user asks about weather, temperature, or forecasts for any location. NOT for: historical weather data, severe weather alerts, or detailed meteorological analysis. No API key needed.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/wiki-maintainer",
+      "name": "wiki-maintainer",
+      "description": "Maintain the OpenClaw memory wiki vault with deterministic pages, managed blocks, and source-backed updates.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/xurl",
+      "name": "xurl",
+      "description": "A CLI tool for making authenticated requests to the X (Twitter) API. Use this skill when you need to post tweets, reply, quote, search, read posts, manage followers, send DMs, upload media, or interact with any X API v2 endpoint.",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/ydc-ai-sdk-integration",
+      "name": "ydc-ai-sdk-integration",
+      "description": "Integrate Vercel AI SDK applications with You.com tools (web",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/ydc-claude-agent-sdk-integration",
+      "name": "ydc-claude-agent-sdk-integration",
+      "description": "Integrate Claude Agent SDK with You.com HTTP MCP server for Python",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/ydc-crewai-mcp-integration",
+      "name": "ydc-crewai-mcp-integration",
+      "description": ">",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/ydc-langchain-integration",
+      "name": "ydc-langchain-integration",
+      "description": ">",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/ydc-openai-agent-sdk-integration",
+      "name": "ydc-openai-agent-sdk-integration",
+      "description": ">",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/youdotcom",
+      "name": "youdotcom",
+      "description": ">",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/youdotcom-api",
+      "name": "youdotcom-api",
+      "description": ">",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    },
+    {
+      "id": "youdotcom-agent-skills/youdotcom-cli",
+      "name": "youdotcom-cli",
+      "description": ">",
+      "category": "youdotcom-agent-skills",
+      "source": "plugin",
+      "plugin": "youdotcom-agent-skills"
+    }
+  ]
+}

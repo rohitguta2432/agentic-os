@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Agentic OS
 
-## Getting Started
+An interactive, force-directed map of every skill in my Claude Code setup —
+**387 skills across 34 clusters** (67 hand-made, 320 from plugins), rendered as
+a living galaxy you can search, filter, and click through.
 
-First, run the development server:
+Each skill is a star. Each cluster is a category. The center is the OS itself.
+Hand-made skills wear a white ring; everything else is pulled from installed
+plugins.
+
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Regenerate the skill map
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The graph is built from a committed snapshot at `data/skills.json`. To rebuild
+it from your own `~/.claude` skills:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run skills     # scans local skills → data/skills.json
+```
 
-## Learn More
+`scripts/generate-skills.mjs` walks your personal skills and installed plugin
+skills, reads each `SKILL.md` front-matter, and writes the snapshot. The app's
+`/api/graph` route reshapes that snapshot into nodes + links at build time.
 
-To learn more about Next.js, take a look at the following resources:
+> The snapshot is committed on purpose: a deployed build can't read your local
+> `~/.claude`, so the data travels with the repo.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Next.js 16** (App Router) + **React 19**
+- **react-force-graph-2d** — canvas force simulation
+- **framer-motion** — panel + overlay motion
+- **Tailwind CSS v4**
 
-## Deploy on Vercel
+## Layout
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+app/
+  page.tsx              client shell — search, filters, detail panel, color map
+  api/graph/route.ts    snapshot → { nodes, links, categories, stats }
+components/
+  graph-canvas.tsx      the canvas galaxy (physics, render, camera)
+data/skills.json        committed skill snapshot
+scripts/generate-skills.mjs   rebuilds the snapshot from ~/.claude
+```
